@@ -2,7 +2,7 @@
    كل النصوص الدينية تُقرأ من data/adhkar.json كما هي، ويُتحقق من بصمتها قبل العرض. */
 (() => {
   "use strict";
-  const VERSION = "1.0.0-beta.4";
+  const VERSION = "1.0.0-beta.5";
   const CAIRO = { lat: 30.0444, lng: 31.2357, name: "القاهرة" };
   const LS = {
     get(k, d) { try { const v = localStorage.getItem("alz." + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
@@ -142,7 +142,10 @@
     const c = cards[i];
     if (!c) return;
     const a = viewArea(), h = a.bottom - a.top, r = c.getBoundingClientRect();
-    let y = window.scrollY + (r.height > h - 16 ? r.top - a.top - 8 : r.top + r.height / 2 - a.mid);
+    const tall = r.height > h - 16;
+    let y = window.scrollY + (tall ? r.top - a.top - 8 : r.top + r.height / 2 - a.mid);
+    // first dhikr: if it already covers the middle of the screen without scrolling, keep the title fully visible
+    if (i === 0) { const t0 = r.top + window.scrollY, b0 = r.bottom + window.scrollY; if (tall || (t0 <= a.mid && b0 >= a.mid && b0 <= a.bottom)) y = 0; }
     if (y < 0) { const l = $("list"); l.style.paddingTop = (parseFloat(l.style.paddingTop) || 4) - y + "px"; y = 0; }
     window.scrollTo({ top: y, behavior: smooth ? "smooth" : "auto" });
   }
@@ -204,6 +207,7 @@
     if (!done) c.classList.remove("folded");
     c.classList.toggle("cur", i === cur && !done);
   }
+  const RING = 2 * Math.PI * 21;
   function updateDock() {
     const it = items[cur];
     const all = doneCount() === items.length;
@@ -213,7 +217,8 @@
     const rem = prog.rem[it.id];
     $("dockNum").textContent = ar(rem);
     $("dockSub").textContent = !LS.get("seenTap", false) && rem === it.count ? "اضغط هنا أو على الذكر" : `باقي من ${ar(it.count)}`;
-    $("dockFill").style.width = `${((it.count - rem) / it.count) * 100}%`;
+    $("dockRing").style.strokeDashoffset = String(RING * (rem / it.count));
+    $("dockRing").style.opacity = rem === it.count ? "0" : "1";
     $("dockUndo").disabled = rem === it.count;
   }
   function updateHeader() {
@@ -221,6 +226,7 @@
     $("tally").textContent = `${ar(n)}/${ar(items.length)}`;
     $("progFill").style.width = `${(n / items.length) * 100}%`;
     $("hint").textContent = hintFor(period, new Date());
+    $("heroTitle").textContent = `أذكار ${PERIOD_AR[period]}`;
   }
   function nextStepText() {
     const now = new Date();
@@ -235,7 +241,7 @@
     if (f) return;
     f = el("section", "finish"); f.id = "finish";
     const m = el("div", "mark"); m.innerHTML = SVG_CHECK;
-    const b = el("button", "link-btn", "ابدأ من جديد");
+    const b = el("button", "soft-btn ghost", "ابدأ من جديد");
     let armed = false;
     b.onclick = () => {
       if (!armed) { armed = true; b.textContent = "اضغط تاني للتأكيد"; setTimeout(() => { armed = false; b.textContent = "ابدأ من جديد"; }, 3000); return; }

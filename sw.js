@@ -1,10 +1,11 @@
 /* ALAzkar service worker — everything is cached on first open so the app works fully offline. */
-const CACHE = "alazkar-v4";
+const CACHE = "alazkar-v5";
 const ASSETS = [
   "./", "index.html", "styles.css", "app.js", "manifest.webmanifest",
   "lib/adhan.umd.min.js",
   "data/adhkar.json", "data/locks.json",
   "fonts/Amiri-Regular.woff2", "fonts/kfgqpc-hafs-18.woff2",
+  "fonts/plex-arabic-400.woff2", "fonts/plex-arabic-500.woff2", "fonts/plex-arabic-600.woff2",
   "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png",
 ];
 
