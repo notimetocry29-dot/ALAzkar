@@ -1,0 +1,2914 @@
+[
+ {
+  "id": "kursi",
+  "texts": {},
+  "errors": [],
+  "witnesses": [
+   {
+    "layer": 3,
+    "who": "الحاكم",
+    "verdict": "صحيح الإسناد",
+    "where": "المستدرك 2064",
+    "evidence": "primary-text"
+   },
+   {
+    "layer": 3,
+    "who": "ابن حبان",
+    "verdict": "أخرجه في صحيحه",
+    "where": "صحيح ابن حبان 784",
+    "evidence": "secondary: الدرر السنية (تخريج صحيح الترغيب 662)"
+   },
+   {
+    "layer": 4,
+    "who": "المنذري",
+    "verdict": "جوّد إسناده",
+    "where": "الترغيب والترهيب",
+    "evidence": "secondary: الكلم الطيب (kalemtayeb.com)"
+   }
+  ],
+  "refs": [
+   [
+    "المستدرك للحاكم",
+    "2064",
+    "طبعة جامع الكبير JK000467"
+   ]
+  ],
+  "quran_checks": [
+   {
+    "aya": "2:255",
+    "match_tanzil_skeleton": true
+   }
+  ],
+  "virtue": {
+   "text": "إذا قرأتها غدوة أجرت منا حتى تمسي وإذا قرأتها حين تمسي أجرت منا حتى تصبح قال أبي فغدوت إلى رسول الله صلى الله عليه وسلم فأخبرته بذلك فقال صدق الخبيث",
+   "src": "oi_hakim.txt",
+   "unit": "no=2064"
+  }
+ },
+ {
+  "id": "muawwidhat",
+  "texts": {},
+  "errors": [],
+  "witnesses": [
+   {
+    "layer": 3,
+    "who": "الترمذي",
+    "verdict": "حسن صحيح غريب",
+    "where": "الجامع 3575",
+    "evidence": "primary-text"
+   },
+   {
+    "layer": 4,
+    "who": "ابن تيمية",
+    "verdict": "أورده للعمل",
+    "where": "الكلم الطيب 18",
+    "evidence": "primary-text: OpenITI"
+   }
+  ],
+  "refs": [
+   [
+    "سنن أبي داود",
+    "5082",
+    "ترقيم محيي الدين عبد الحميد"
+   ],
+   [
+    "جامع الترمذي",
+    "3575",
+    "ترقيم أحمد شاكر"
+   ]
+  ],
+  "quran_checks": [
+   {
+    "aya": "112:1",
+    "match_tanzil_skeleton": true
+   },
+   {
+    "aya": "112:2",
+    "match_tanzil_skeleton": true
+   },
+   {
+    "aya": "112:3",
+    "match_tanzil_skeleton": true
+   },
+   {
+    "aya": "112:4",
+    "match_tanzil_skeleton": true
+   },
+   {
+    "aya": "113:1",
+    "match_tanzil_skeleton": true
+   },
+   {
+    "aya": "113:2",
+    "match_tanzil_skeleton": true
+   },
+   {
+    "aya": "113:3",
+    "match_tanzil_skeleton": true
+   },
+   {
+    "aya": "113:4",
+    "match_tanzil_skeleton": true
+   },
+   {
+    "aya": "113:5",
+    "match_tanzil_skeleton": true
+   },
+   {
+    "aya": "114:1",
+    "match_tanzil_skeleton": true
+   },
+   {
+    "aya": "114:2",
+    "match_tanzil_skeleton": true
+   },
+   {
+    "aya": "114:3",
+    "match_tanzil_skeleton": true
+   },
+   {
+    "aya": "114:4",
+    "match_tanzil_skeleton": true
+   },
+   {
+    "aya": "114:5",
+    "match_tanzil_skeleton": true
+   },
+   {
+    "aya": "114:6",
+    "match_tanzil_skeleton": true
+   }
+  ],
+  "virtue": {
+   "text": "قُلْ هُوَ اللَّهُ أَحَدٌ وَالْمُعَوِّذَتَيْنِ حِينَ تُمْسِي وَحِينَ تُصْبِحُ ثَلاَثَ مَرَّاتٍ تَكْفِيكَ مِنْ كُلِّ شَيْءٍ",
+   "src": "hj_abudawud.json",
+   "unit": "idInBook=5084"
+  }
+ },
+ {
+  "id": "mulk",
+  "texts": {
+   "evening": {
+    "text": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ وَالْحَمْدُ لِلَّهِ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
+    "src": "hj_muslim.json",
+    "unit": "idInBook=6740",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "hj_abudawud.json",
+      "unit": "idInBook=5073",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_musnad-ahmad-ibn-hanbal.csv",
+      "unit": "iwno=3976",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sahih-muslim.csv",
+      "unit": "iwno=4900",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_abudawud_117359.txt",
+      "unit": "no=5071",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_ahmad.txt",
+      "unit": "no=4192",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_muslim.txt",
+      "unit": "no=2723",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sahih-muslim.csv",
+      "unit": "iwno=4901",
+      "family": "iw_",
+      "strict_word_diffs": [
+       [
+        "شيء",
+        "شىء"
+       ]
+      ]
+     },
+     {
+      "file": "oi_muslim.txt",
+      "unit": "no=2723",
+      "family": "oi_",
+      "strict_word_diffs": [
+       [
+        "شيء",
+        "شىء"
+       ]
+      ]
+     }
+    ],
+    "vowel_unattested": []
+   }
+  },
+  "errors": [],
+  "witnesses": [
+   {
+    "layer": 1,
+    "who": "مسلم",
+    "verdict": "أخرجه في الصحيح",
+    "where": "صحيح مسلم 2723",
+    "evidence": "primary-text"
+   },
+   {
+    "layer": 4,
+    "who": "ابن تيمية",
+    "verdict": "أورده للعمل",
+    "where": "الكلم الطيب 17",
+    "evidence": "primary-text: OpenITI"
+   }
+  ],
+  "refs": [
+   [
+    "صحيح مسلم",
+    "2723",
+    "ترقيم محمد فؤاد عبد الباقي"
+   ]
+  ]
+ },
+ {
+  "id": "bika",
+  "texts": {
+   "morning": {
+    "text": "اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ الْمَصِيرُ",
+    "src": "iw_musnad-ahmad-ibn-hanbal.csv",
+    "unit": "iwno=8295",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "hj_tirmidhi.json",
+      "unit": "idInBook=3475",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-al-tirmidhi.csv",
+      "unit": "iwno=3313",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_ahmad.txt",
+      "unit": "no=8649",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_tirmidhi.txt",
+      "unit": "no=3391",
+      "family": "oi_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   },
+   "evening": {
+    "text": "اللَّهُمَّ بِكَ أَمْسَيْنَا وَبِكَ أَصْبَحْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ",
+    "src": "hj_tirmidhi.json",
+    "unit": "idInBook=3475",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "iw_sunan-al-tirmidhi.csv",
+      "unit": "iwno=3313",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_tirmidhi.txt",
+      "unit": "no=3391",
+      "family": "oi_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   }
+  },
+  "errors": [],
+  "witnesses": [
+   {
+    "layer": 2,
+    "who": "الإمام أحمد",
+    "verdict": "رواه في المسند (قرينة)",
+    "where": "المسند",
+    "evidence": "primary-text"
+   },
+   {
+    "layer": 3,
+    "who": "الترمذي",
+    "verdict": "حسن",
+    "where": "الجامع 3391",
+    "evidence": "primary-text"
+   },
+   {
+    "layer": 4,
+    "who": "ابن تيمية",
+    "verdict": "أورده للعمل",
+    "where": "الكلم الطيب 19",
+    "evidence": "primary-text: OpenITI"
+   }
+  ],
+  "refs": [
+   [
+    "مسند أحمد",
+    "8295",
+    "ترقيم إسلام وير"
+   ],
+   [
+    "جامع الترمذي",
+    "3391",
+    "ترقيم أحمد شاكر"
+   ]
+  ]
+ },
+ {
+  "id": "sayyid",
+  "texts": {
+   "morning": {
+    "text": "اللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ",
+    "src": "hj_bukhari.json",
+    "unit": "idInBook=6069",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "iw_sahih-bukhari.csv",
+      "unit": "iwno=5831",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_bukhari.txt",
+      "unit": "no=5947",
+      "family": "oi_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   },
+   "evening": {
+    "text": "اللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ",
+    "src": "hj_bukhari.json",
+    "unit": "idInBook=6069",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "iw_sahih-bukhari.csv",
+      "unit": "iwno=5831",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_bukhari.txt",
+      "unit": "no=5947",
+      "family": "oi_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   }
+  },
+  "errors": [],
+  "witnesses": [
+   {
+    "layer": 1,
+    "who": "البخاري",
+    "verdict": "أخرجه في الصحيح",
+    "where": "صحيح البخاري 6306",
+    "evidence": "primary-text"
+   }
+  ],
+  "refs": [
+   [
+    "صحيح البخاري",
+    "6306",
+    "ترقيم محمد فؤاد عبد الباقي"
+   ]
+  ],
+  "virtue": {
+   "text": "وَمَنْ قَالَهَا مِنَ النَّهَارِ مُوقِنًا بِهَا، فَمَاتَ مِنْ يَوْمِهِ قَبْلَ أَنْ يُمْسِيَ، فَهُوَ مِنْ أَهْلِ الْجَنَّةِ، وَمَنْ قَالَهَا مِنَ اللَّيْلِ وَهْوَ مُوقِنٌ بِهَا، فَمَاتَ قَبْلَ أَنْ يُصْبِحَ، فَهْوَ مِنْ أَهْلِ الْجَنَّةِ",
+   "src": "hj_bukhari.json",
+   "unit": "idInBook=6069"
+  }
+ },
+ {
+  "id": "alim",
+  "texts": {
+   "morning": {
+    "text": "اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ فَاطِرَ السَّمَوَاتِ وَالأَرْضِ رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ أَنْتَ أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ",
+    "src": "hj_tirmidhi.json",
+    "unit": "idInBook=3476",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "hj_ahmed.json",
+      "unit": "idInBook=60",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_musnad-ahmad-ibn-hanbal.csv",
+      "unit": "iwno=60",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-al-tirmidhi.csv",
+      "unit": "iwno=3314",
+      "family": "iw_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   },
+   "evening": {
+    "text": "اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ فَاطِرَ السَّمَوَاتِ وَالأَرْضِ رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ أَنْتَ أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ",
+    "src": "hj_tirmidhi.json",
+    "unit": "idInBook=3476",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "hj_ahmed.json",
+      "unit": "idInBook=60",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_musnad-ahmad-ibn-hanbal.csv",
+      "unit": "iwno=60",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-al-tirmidhi.csv",
+      "unit": "iwno=3314",
+      "family": "iw_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   }
+  },
+  "errors": [],
+  "witnesses": [
+   {
+    "layer": 3,
+    "who": "الترمذي",
+    "verdict": "حسن صحيح",
+    "where": "الجامع 3392",
+    "evidence": "primary-text"
+   },
+   {
+    "layer": 3,
+    "who": "الحاكم",
+    "verdict": "صحيح الإسناد",
+    "where": "المستدرك 1892",
+    "evidence": "primary-text"
+   },
+   {
+    "layer": 4,
+    "who": "ابن تيمية",
+    "verdict": "أورده للعمل",
+    "where": "الكلم الطيب 21",
+    "evidence": "primary-text: OpenITI"
+   }
+  ],
+  "refs": [
+   [
+    "جامع الترمذي",
+    "3392",
+    "ترقيم أحمد شاكر"
+   ],
+   [
+    "سنن أبي داود",
+    "5067",
+    "ترقيم محيي الدين عبد الحميد"
+   ]
+  ],
+  "virtue": {
+   "text": "قُلْهُ إِذَا أَصْبَحْتَ وَإِذَا أَمْسَيْتَ وَإِذَا أَخَذْتَ مَضْجَعَكَ",
+   "src": "hj_tirmidhi.json",
+   "unit": "idInBook=3476"
+  }
+ },
+ {
+  "id": "bismillah",
+  "texts": {
+   "morning": {
+    "text": "بِسْمِ اللَّهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الأَرْضِ وَلاَ فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+    "src": "hj_tirmidhi.json",
+    "unit": "idInBook=3472",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "hj_abudawud.json",
+      "unit": "idInBook=5090",
+      "family": "hj_",
+      "strict_word_diffs": [
+       [
+        "شىء",
+        "شيء"
+       ]
+      ]
+     },
+     {
+      "file": "hj_adab.json",
+      "unit": "idInBook=662",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_ahmed.json",
+      "unit": "idInBook=418",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_ibnmajah.json",
+      "unit": "idInBook=3605",
+      "family": "hj_",
+      "strict_word_diffs": [
+       [
+        "شىء",
+        "شيء"
+       ]
+      ]
+     },
+     {
+      "file": "iw_musnad-ahmad-ibn-hanbal.csv",
+      "unit": "iwno=418",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-abu-dawud.csv",
+      "unit": "iwno=4425",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-al-tirmidhi.csv",
+      "unit": "iwno=3310",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-ibn-maja.csv",
+      "unit": "iwno=3859",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_abudawud_1726.txt",
+      "unit": "no=5088",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_adab.txt",
+      "unit": "no=660",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_ahmad.txt",
+      "unit": "no=446",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_tirmidhi.txt",
+      "unit": "no=3388",
+      "family": "oi_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   },
+   "evening": {
+    "text": "بِسْمِ اللَّهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الأَرْضِ وَلاَ فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+    "src": "hj_tirmidhi.json",
+    "unit": "idInBook=3472",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "hj_abudawud.json",
+      "unit": "idInBook=5090",
+      "family": "hj_",
+      "strict_word_diffs": [
+       [
+        "شىء",
+        "شيء"
+       ]
+      ]
+     },
+     {
+      "file": "hj_adab.json",
+      "unit": "idInBook=662",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_ahmed.json",
+      "unit": "idInBook=418",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_ibnmajah.json",
+      "unit": "idInBook=3605",
+      "family": "hj_",
+      "strict_word_diffs": [
+       [
+        "شىء",
+        "شيء"
+       ]
+      ]
+     },
+     {
+      "file": "iw_musnad-ahmad-ibn-hanbal.csv",
+      "unit": "iwno=418",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-abu-dawud.csv",
+      "unit": "iwno=4425",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-al-tirmidhi.csv",
+      "unit": "iwno=3310",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-ibn-maja.csv",
+      "unit": "iwno=3859",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_abudawud_1726.txt",
+      "unit": "no=5088",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_adab.txt",
+      "unit": "no=660",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_ahmad.txt",
+      "unit": "no=446",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_tirmidhi.txt",
+      "unit": "no=3388",
+      "family": "oi_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   }
+  },
+  "errors": [],
+  "witnesses": [
+   {
+    "layer": 3,
+    "who": "الترمذي",
+    "verdict": "حسن صحيح غريب",
+    "where": "الجامع 3388",
+    "evidence": "primary-text"
+   },
+   {
+    "layer": 3,
+    "who": "الحاكم",
+    "verdict": "صحيح الإسناد",
+    "where": "المستدرك 1895",
+    "evidence": "primary-text"
+   },
+   {
+    "layer": 4,
+    "who": "ابن تيمية",
+    "verdict": "أورده للعمل",
+    "where": "الكلم الطيب 22",
+    "evidence": "primary-text: OpenITI"
+   }
+  ],
+  "refs": [
+   [
+    "جامع الترمذي",
+    "3388",
+    "ترقيم أحمد شاكر"
+   ],
+   [
+    "سنن أبي داود",
+    "5088",
+    "ترقيم محيي الدين عبد الحميد"
+   ]
+  ],
+  "virtue": {
+   "text": "ثَلاَثَ مَرَّاتٍ لَمْ تُصِبْهُ فَجْأَةُ بَلاَءٍ حَتَّى يُصْبِحَ وَمَنْ قَالَهَا حِينَ يُصْبِحُ ثَلاَثَ مَرَّاتٍ لَمْ تُصِبْهُ فَجْأَةُ بَلاَءٍ حَتَّى يُمْسِيَ",
+   "src": "hj_abudawud.json",
+   "unit": "idInBook=5090"
+  }
+ },
+ {
+  "id": "afiya",
+  "texts": {
+   "morning": {
+    "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي اللَّهُمَّ اسْتُرْ عَوْرَاتِي وَآمِنْ رَوْعَاتِي اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ وَمِنْ خَلْفِي وَعَنْ يَمِينِي وَعَنْ شِمَالِي وَمِنْ فَوْقِي وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي",
+    "src": "iw_musnad-ahmad-ibn-hanbal.csv",
+    "unit": "iwno=4554",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "oi_ahmad.txt",
+      "unit": "no=4785",
+      "family": "oi_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   },
+   "evening": {
+    "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي اللَّهُمَّ اسْتُرْ عَوْرَاتِي وَآمِنْ رَوْعَاتِي اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ وَمِنْ خَلْفِي وَعَنْ يَمِينِي وَعَنْ شِمَالِي وَمِنْ فَوْقِي وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي",
+    "src": "iw_musnad-ahmad-ibn-hanbal.csv",
+    "unit": "iwno=4554",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "oi_ahmad.txt",
+      "unit": "no=4785",
+      "family": "oi_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   }
+  },
+  "errors": [],
+  "witnesses": [
+   {
+    "layer": 2,
+    "who": "الإمام أحمد",
+    "verdict": "رواه في المسند (قرينة)",
+    "where": "المسند",
+    "evidence": "primary-text"
+   },
+   {
+    "layer": 3,
+    "who": "الحاكم",
+    "verdict": "صحيح الإسناد (من طريق الإمام أحمد)",
+    "where": "المستدرك 1902",
+    "evidence": "primary-text"
+   },
+   {
+    "layer": 4,
+    "who": "ابن تيمية",
+    "verdict": "أورده للعمل",
+    "where": "الكلم الطيب 23",
+    "evidence": "primary-text: OpenITI"
+   }
+  ],
+  "refs": [
+   [
+    "مسند أحمد",
+    "4554",
+    "ترقيم إسلام وير"
+   ],
+   [
+    "سنن أبي داود",
+    "5074",
+    "ترقيم محيي الدين عبد الحميد"
+   ]
+  ]
+ },
+ {
+  "id": "ashhad",
+  "texts": {
+   "morning": {
+    "text": "اللَّهُمَّ إِنِّي أَصْبَحْتُ أُشْهِدُكَ وَأُشْهِدُ حَمَلَةَ عَرْشِكَ وَمَلاَئِكَتَكَ وَجَمِيعَ خَلْقِكَ أَنَّكَ أَنْتَ اللَّهُ لاَ إِلَهَ إِلاَّ أَنْتَ وَأَنَّ مُحَمَّدًا عَبْدُكَ وَرَسُولُكَ",
+    "src": "hj_abudawud.json",
+    "unit": "idInBook=5071",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "iw_sunan-abu-dawud.csv",
+      "unit": "iwno=4407",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_abudawud_117359.txt",
+      "unit": "no=5069",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_abudawud_1726.txt",
+      "unit": "no=5069",
+      "family": "oi_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   }
+  },
+  "errors": [],
+  "witnesses": [
+   {
+    "layer": 4,
+    "who": "ابن تيمية",
+    "verdict": "أورده للعمل",
+    "where": "الكلم الطيب 25 (طبعة الألباني)",
+    "evidence": "secondary: الدرر السنية"
+   },
+   {
+    "layer": 4,
+    "who": "ابن حجر",
+    "verdict": "حسّنه بمجموع طريقيه (5069 و5078)",
+    "where": "نتائج الأفكار 2/357",
+    "evidence": "secondary: تحقيق الأرناؤوط لسنن أبي داود"
+   }
+  ],
+  "refs": [
+   [
+    "سنن أبي داود",
+    "5069",
+    "ترقيم محيي الدين عبد الحميد"
+   ]
+  ],
+  "virtue": {
+   "text": "أَعْتَقَ اللَّهُ رُبْعَهُ مِنَ النَّارِ فَمَنْ قَالَهَا مَرَّتَيْنِ أَعْتَقَ اللَّهُ نِصْفَهُ وَمَنْ قَالَهَا ثَلاَثًا أَعْتَقَ اللَّهُ ثَلاَثَةَ أَرْبَاعِهِ فَإِنْ قَالَهَا أَرْبَعًا أَعْتَقَهُ اللَّهُ مِنَ النَّارِ",
+   "src": "hj_abudawud.json",
+   "unit": "idInBook=5071"
+  }
+ },
+ {
+  "id": "nima",
+  "texts": {
+   "morning": {
+    "text": "اللَّهُمَّ مَا أَصْبَحَ بِي مِنْ نِعْمَةٍ فَمِنْكَ وَحْدَكَ لاَ شَرِيكَ لَكَ فَلَكَ الْحَمْدُ وَلَكَ الشُّكْرُ",
+    "src": "hj_abudawud.json",
+    "unit": "idInBook=5075",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "iw_sunan-abu-dawud.csv",
+      "unit": "iwno=4411",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_abudawud_117359.txt",
+      "unit": "no=5073",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_abudawud_1726.txt",
+      "unit": "no=5073",
+      "family": "oi_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   }
+  },
+  "errors": [],
+  "witnesses": [
+   {
+    "layer": 4,
+    "who": "ابن تيمية",
+    "verdict": "أورده للعمل",
+    "where": "الكلم الطيب 26 (طبعة الألباني)",
+    "evidence": "secondary: الدرر السنية"
+   },
+   {
+    "layer": 3,
+    "who": "ابن حبان",
+    "verdict": "أخرجه في صحيحه",
+    "where": "صحيح ابن حبان 861",
+    "evidence": "secondary: نص الحديث في صحيح ابن حبان 861 (ترقيم الرسالة) منقول في موقعين مستقلين: islamicurdubooks.com وen.tohed.com — من طريق عبد الله بن عنبسة عن ابن عباس، وفيه زيادة «أو بأحد من خلقك»"
+   }
+  ],
+  "refs": [
+   [
+    "سنن أبي داود",
+    "5073",
+    "ترقيم محيي الدين عبد الحميد"
+   ]
+  ],
+  "virtue": {
+   "text": "فَقَدْ أَدَّى شُكْرَ يَوْمِهِ وَمَنْ قَالَ مِثْلَ ذَلِكَ حِينَ يُمْسِي فَقَدْ أَدَّى شُكْرَ لَيْلَتِهِ",
+   "src": "hj_abudawud.json",
+   "unit": "idInBook=5075"
+  }
+ },
+ {
+  "id": "radit",
+  "texts": {
+   "morning": {
+    "text": "رَضِيتُ بِاللَّهِ رَبًّا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ نَبِيًّا",
+    "src": "iw_musnad-ahmad-ibn-hanbal.csv",
+    "unit": "iwno=18200",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "hj_darimi.json",
+      "unit": "idInBook=2446",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_ibnmajah.json",
+      "unit": "idInBook=455",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_tirmidhi.json",
+      "unit": "idInBook=3473",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-al-tirmidhi.csv",
+      "unit": "iwno=3311",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-ibn-maja.csv",
+      "unit": "iwno=713",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_ahmad.txt",
+      "unit": "no=23111",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_hakim.txt",
+      "unit": "no=1905",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_hakim2.txt",
+      "unit": "no=1905",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_tirmidhi.txt",
+      "unit": "no=3389",
+      "family": "oi_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   },
+   "evening": {
+    "text": "رَضِيتُ بِاللَّهِ رَبًّا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ نَبِيًّا",
+    "src": "iw_musnad-ahmad-ibn-hanbal.csv",
+    "unit": "iwno=18200",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "hj_darimi.json",
+      "unit": "idInBook=2446",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_ibnmajah.json",
+      "unit": "idInBook=455",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_tirmidhi.json",
+      "unit": "idInBook=3473",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-al-tirmidhi.csv",
+      "unit": "iwno=3311",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-ibn-maja.csv",
+      "unit": "iwno=713",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_ahmad.txt",
+      "unit": "no=23111",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_hakim.txt",
+      "unit": "no=1905",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_hakim2.txt",
+      "unit": "no=1905",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_tirmidhi.txt",
+      "unit": "no=3389",
+      "family": "oi_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   }
+  },
+  "errors": [],
+  "witnesses": [
+   {
+    "layer": 2,
+    "who": "الإمام أحمد",
+    "verdict": "رواه في المسند من عدة طرق، وفيها العدد ثلاثًا (قرينة)",
+    "where": "المسند",
+    "evidence": "primary-text"
+   },
+   {
+    "layer": 3,
+    "who": "الحاكم",
+    "verdict": "صحيح الإسناد (رواه من طريق الإمام أحمد)",
+    "where": "المستدرك 1905",
+    "evidence": "primary-text"
+   },
+   {
+    "layer": 3,
+    "who": "الترمذي",
+    "verdict": "حسن غريب (من حديث ثوبان، المساء)",
+    "where": "الجامع 3389",
+    "evidence": "primary-text"
+   }
+  ],
+  "refs": [
+   [
+    "مسند أحمد",
+    "18200",
+    "ترقيم إسلام وير"
+   ]
+  ],
+  "virtue": {
+   "text": "كَانَ حَقًّا عَلَى اللَّهِ أَنْ يُرْضِيَهُ يَوْمَ الْقِيَامَةِ",
+   "src": "iw_musnad-ahmad-ibn-hanbal.csv",
+   "unit": "iwno=18200"
+  }
+ },
+ {
+  "id": "yahayy",
+  "texts": {
+   "morning": {
+    "text": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ أَصْلِحْ لِي شَأْنِي كُلَّهُ وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ",
+    "src": "oi_hakim.txt",
+    "unit": "no=2000",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": [
+     {
+      "word": "يا",
+      "to": "يَا",
+      "method": "next:hj_",
+      "count": 1,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "حي",
+      "to": "حَيُّ",
+      "method": "both-neighbours:hj_",
+      "count": 14,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "يا",
+      "to": "يَا",
+      "method": "both-neighbours:hj_",
+      "count": 19,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "قيوم",
+      "to": "قَيُّومُ",
+      "method": "both-neighbours:hj_",
+      "count": 13,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "برحمتك",
+      "to": "بِرَحْمَتِكَ",
+      "method": "both-neighbours:hj_",
+      "count": 4,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "أستغيث",
+      "to": "أَسْتَغِيثُ",
+      "method": "bigram-prev",
+      "count": 2,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "أصلح",
+      "to": "أَصْلِحْ",
+      "method": "next:hj_",
+      "count": 4,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "لي",
+      "to": "لِي",
+      "method": "both-neighbours:hj_",
+      "count": 11,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "شأني",
+      "to": "شَأْنِي",
+      "method": "both-neighbours:hj_",
+      "count": 6,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "كله",
+      "to": "كُلَّهُ",
+      "method": "both-neighbours:hj_",
+      "count": 8,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "ولا",
+      "to": "وَلَا",
+      "method": "bigram-prev",
+      "count": 3,
+      "alternatives": [
+       "وَلاَ"
+      ],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "تكلني",
+      "to": "تَكِلْنِي",
+      "method": "next:hj_",
+      "count": 1,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "إلى",
+      "to": "إِلَى",
+      "method": "both-neighbours:hj_",
+      "count": 16,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "نفسي",
+      "to": "نَفْسِي",
+      "method": "both-neighbours:hj_",
+      "count": 16,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "طرفة",
+      "to": "طَرْفَةَ",
+      "method": "both-neighbours:hj_",
+      "count": 8,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "عين",
+      "to": "عَيْنٍ",
+      "method": "bigram-prev",
+      "count": 6,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     }
+    ],
+    "cross_check": [
+     {
+      "file": "oi_hakim2.txt",
+      "unit": "no=2000",
+      "family": "oi_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   },
+   "evening": {
+    "text": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ أَصْلِحْ لِي شَأْنِي كُلَّهُ وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ",
+    "src": "oi_hakim.txt",
+    "unit": "no=2000",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": [
+     {
+      "word": "يا",
+      "to": "يَا",
+      "method": "next:hj_",
+      "count": 1,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "حي",
+      "to": "حَيُّ",
+      "method": "both-neighbours:hj_",
+      "count": 14,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "يا",
+      "to": "يَا",
+      "method": "both-neighbours:hj_",
+      "count": 19,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "قيوم",
+      "to": "قَيُّومُ",
+      "method": "both-neighbours:hj_",
+      "count": 13,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "برحمتك",
+      "to": "بِرَحْمَتِكَ",
+      "method": "both-neighbours:hj_",
+      "count": 4,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "أستغيث",
+      "to": "أَسْتَغِيثُ",
+      "method": "bigram-prev",
+      "count": 2,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "أصلح",
+      "to": "أَصْلِحْ",
+      "method": "next:hj_",
+      "count": 4,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "لي",
+      "to": "لِي",
+      "method": "both-neighbours:hj_",
+      "count": 11,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "شأني",
+      "to": "شَأْنِي",
+      "method": "both-neighbours:hj_",
+      "count": 6,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "كله",
+      "to": "كُلَّهُ",
+      "method": "both-neighbours:hj_",
+      "count": 8,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "ولا",
+      "to": "وَلَا",
+      "method": "bigram-prev",
+      "count": 3,
+      "alternatives": [
+       "وَلاَ"
+      ],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "تكلني",
+      "to": "تَكِلْنِي",
+      "method": "next:hj_",
+      "count": 1,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "إلى",
+      "to": "إِلَى",
+      "method": "both-neighbours:hj_",
+      "count": 16,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "نفسي",
+      "to": "نَفْسِي",
+      "method": "both-neighbours:hj_",
+      "count": 16,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "طرفة",
+      "to": "طَرْفَةَ",
+      "method": "both-neighbours:hj_",
+      "count": 8,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "عين",
+      "to": "عَيْنٍ",
+      "method": "bigram-prev",
+      "count": 6,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     }
+    ],
+    "cross_check": [
+     {
+      "file": "oi_hakim2.txt",
+      "unit": "no=2000",
+      "family": "oi_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   }
+  },
+  "errors": [],
+  "witnesses": [
+   {
+    "layer": 3,
+    "who": "الحاكم",
+    "verdict": "صحيح على شرط الشيخين",
+    "where": "المستدرك 2000",
+    "evidence": "primary-text"
+   },
+   {
+    "layer": 4,
+    "who": "المنذري",
+    "verdict": "إسناده صحيح",
+    "where": "الترغيب والترهيب 1/313",
+    "evidence": "secondary: islamqa"
+   }
+  ],
+  "refs": [
+   [
+    "المستدرك للحاكم",
+    "2000",
+    "طبعة جامع الكبير JK000467"
+   ]
+  ]
+ },
+ {
+  "id": "fitra",
+  "texts": {
+   "morning": {
+    "text": "أَصْبَحْنَا عَلَى فِطْرَةِ الْإِسْلَامِ وَعَلَى كَلِمَةِ الْإِخْلَاصِ وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ حَنِيفًا مُسْلِمًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ",
+    "src": "oi_ahmad.txt",
+    "unit": "no=15363",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": [
+     {
+      "word": "أصبحنا",
+      "to": "أَصْبَحْنَا",
+      "method": "next:hj_",
+      "count": 1,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "على",
+      "to": "عَلَى",
+      "method": "both-neighbours:hj_",
+      "count": 14,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "فطرة",
+      "to": "فِطْرَةِ",
+      "method": "both-neighbours:hj_",
+      "count": 16,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "الإسلام",
+      "to": "الْإِسْلَامِ",
+      "method": "both-neighbours:iw_",
+      "count": 9,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "وعلى",
+      "to": "وَعَلَى",
+      "method": "both-neighbours:iw_",
+      "count": 4,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "كلمة",
+      "to": "كَلِمَةِ",
+      "method": "next:hj_",
+      "count": 1,
+      "alternatives": [
+       "كَلِمَةُ"
+      ],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "الإخلاص",
+      "to": "الْإِخْلَاصِ",
+      "method": "both-neighbours:iw_",
+      "count": 8,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "وعلى",
+      "to": "وَعَلَى",
+      "method": "both-neighbours:iw_",
+      "count": 5,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "دين",
+      "to": "دِينِ",
+      "method": "both-neighbours:iw_",
+      "count": 5,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "نبينا",
+      "to": "نَبِيِّنَا",
+      "method": "next:hj_",
+      "count": 2,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "محمد",
+      "to": "مُحَمَّدٍ",
+      "method": "both-neighbours:hj_",
+      "count": 391,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "صلى",
+      "to": "صَلَّى",
+      "method": "both-neighbours:hj_",
+      "count": 88580,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "الله",
+      "to": "اللَّهُ",
+      "method": "both-neighbours:hj_",
+      "count": 176774,
+      "alternatives": [
+       "اللهُ"
+      ],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "عليه",
+      "to": "عَلَيْهِ",
+      "method": "both-neighbours:hj_",
+      "count": 176900,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "وسلم",
+      "to": "وَسَلَّمَ",
+      "method": "both-neighbours:hj_",
+      "count": 88135,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "وعلى",
+      "to": "وَعَلَى",
+      "method": "both-neighbours:hj_",
+      "count": 50,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "ملة",
+      "to": "مِلَّةِ",
+      "method": "both-neighbours:iw_",
+      "count": 17,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "أبينا",
+      "to": "أَبِينَا",
+      "method": "next:hj_",
+      "count": 3,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "إبراهيم",
+      "to": "إِبْرَاهِيمَ",
+      "method": "both-neighbours:hj_",
+      "count": 18,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "حنيفا",
+      "to": "حَنِيفًا",
+      "method": "both-neighbours:hj_",
+      "count": 18,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "مسلما",
+      "to": "مُسْلِمًا",
+      "method": "both-neighbours:hj_",
+      "count": 19,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "وما",
+      "to": "وَمَا",
+      "method": "both-neighbours:hj_",
+      "count": 218,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "كان",
+      "to": "كَانَ",
+      "method": "both-neighbours:hj_",
+      "count": 962,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "من",
+      "to": "مِنَ",
+      "method": "both-neighbours:hj_",
+      "count": 154,
+      "alternatives": [
+       "مِنْ"
+      ],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     },
+     {
+      "word": "المشركين",
+      "to": "الْمُشْرِكِينَ",
+      "method": "bigram-prev",
+      "count": 234,
+      "alternatives": [],
+      "families": [
+       "hj_",
+       "iw_"
+      ]
+     }
+    ],
+    "cross_check": [
+     {
+      "file": "iw_musnad-ahmad-ibn-hanbal.csv",
+      "unit": "iwno=14818",
+      "family": "iw_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   }
+  },
+  "errors": [],
+  "witnesses": [
+   {
+    "layer": 2,
+    "who": "الإمام أحمد",
+    "verdict": "رواه في المسند (قرينة)",
+    "where": "المسند",
+    "evidence": "primary-text"
+   },
+   {
+    "layer": 4,
+    "who": "النووي",
+    "verdict": "إسناده صحيح",
+    "where": "الأذكار 113",
+    "evidence": "secondary: الدرر/surahquran"
+   },
+   {
+    "layer": 4,
+    "who": "ابن حجر",
+    "verdict": "حسن",
+    "where": "نتائج الأفكار 2/401",
+    "evidence": "secondary: الدرر السنية"
+   }
+  ],
+  "refs": [
+   [
+    "مسند أحمد",
+    "15363",
+    "طبعة الرسالة (الأرنؤوط)"
+   ],
+   [
+    "مسند أحمد",
+    "15360",
+    "طبعة الرسالة — بلفظ الصباح فقط"
+   ]
+  ]
+ },
+ {
+  "id": "adad",
+  "texts": {
+   "morning": {
+    "text": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ",
+    "src": "hj_muslim.json",
+    "unit": "idInBook=6745",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "hj_abudawud.json",
+      "unit": "idInBook=1504",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sahih-muslim.csv",
+      "unit": "iwno=4905",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-abu-dawud.csv",
+      "unit": "iwno=1285",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_abudawud_117359.txt",
+      "unit": "no=1503",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_abudawud_1726.txt",
+      "unit": "no=1503",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_muslim.txt",
+      "unit": "no=2726",
+      "family": "oi_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   }
+  },
+  "errors": [],
+  "witnesses": [
+   {
+    "layer": 1,
+    "who": "مسلم",
+    "verdict": "أخرجه في الصحيح",
+    "where": "صحيح مسلم 2726",
+    "evidence": "primary-text"
+   }
+  ],
+  "refs": [
+   [
+    "صحيح مسلم",
+    "2726",
+    "ترقيم محمد فؤاد عبد الباقي"
+   ]
+  ],
+  "virtue": {
+   "text": "لَقَدْ قُلْتُ بَعْدَكِ أَرْبَعَ كَلِمَاتٍ ثَلاَثَ مَرَّاتٍ لَوْ وُزِنَتْ بِمَا قُلْتِ مُنْذُ الْيَوْمِ لَوَزَنَتْهُنَّ",
+   "src": "hj_muslim.json",
+   "unit": "idInBook=6745"
+  }
+ },
+ {
+  "id": "tahlil10",
+  "texts": {
+   "morning": {
+    "text": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+    "src": "hj_tirmidhi.json",
+    "unit": "idInBook=3558",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "hj_abudawud.json",
+      "unit": "idInBook=1906",
+      "family": "hj_",
+      "strict_word_diffs": [
+       [
+        "شىء",
+        "شيء"
+       ]
+      ]
+     },
+     {
+      "file": "hj_darimi.json",
+      "unit": "idInBook=1149",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_ibnmajah.json",
+      "unit": "idInBook=2810",
+      "family": "hj_",
+      "strict_word_diffs": [
+       [
+        "شىء",
+        "شيء"
+       ]
+      ]
+     },
+     {
+      "file": "hj_nasai.json",
+      "unit": "idInBook=2967",
+      "family": "hj_",
+      "strict_word_diffs": [
+       [
+        "شىء",
+        "شيء"
+       ]
+      ]
+     },
+     {
+      "file": "iw_musnad-ahmad-ibn-hanbal.csv",
+      "unit": "iwno=22465",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-abu-dawud.csv",
+      "unit": "iwno=1628",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-al-nasai.csv",
+      "unit": "iwno=2912",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-al-tirmidhi.csv",
+      "unit": "iwno=275",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-ibn-maja.csv",
+      "unit": "iwno=3065",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_abudawud_117359.txt",
+      "unit": "no=1905",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_abudawud_1726.txt",
+      "unit": "no=1905",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_ahmad.txt",
+      "unit": "no=23568",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_hakim.txt",
+      "unit": "no=1975",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_hakim2.txt",
+      "unit": "no=1975",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_tirmidhi.txt",
+      "unit": "no=299",
+      "family": "oi_",
+      "strict_word_diffs": [
+       [
+        "يحيى",
+        "يحيي"
+       ]
+      ]
+     }
+    ],
+    "vowel_unattested": []
+   },
+   "evening": {
+    "text": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+    "src": "hj_tirmidhi.json",
+    "unit": "idInBook=3618",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "hj_abudawud.json",
+      "unit": "idInBook=1906",
+      "family": "hj_",
+      "strict_word_diffs": [
+       [
+        "شىء",
+        "شيء"
+       ]
+      ]
+     },
+     {
+      "file": "hj_darimi.json",
+      "unit": "idInBook=1149",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_ibnmajah.json",
+      "unit": "idInBook=2810",
+      "family": "hj_",
+      "strict_word_diffs": [
+       [
+        "شىء",
+        "شيء"
+       ]
+      ]
+     },
+     {
+      "file": "hj_nasai.json",
+      "unit": "idInBook=2967",
+      "family": "hj_",
+      "strict_word_diffs": [
+       [
+        "شىء",
+        "شيء"
+       ]
+      ]
+     },
+     {
+      "file": "iw_musnad-ahmad-ibn-hanbal.csv",
+      "unit": "iwno=22465",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-abu-dawud.csv",
+      "unit": "iwno=1628",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-al-nasai.csv",
+      "unit": "iwno=2912",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-al-tirmidhi.csv",
+      "unit": "iwno=275",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-ibn-maja.csv",
+      "unit": "iwno=3065",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_abudawud_117359.txt",
+      "unit": "no=1905",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_abudawud_1726.txt",
+      "unit": "no=1905",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_ahmad.txt",
+      "unit": "no=23568",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_hakim.txt",
+      "unit": "no=1975",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_hakim2.txt",
+      "unit": "no=1975",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_tirmidhi.txt",
+      "unit": "no=299",
+      "family": "oi_",
+      "strict_word_diffs": [
+       [
+        "يحيى",
+        "يحيي"
+       ]
+      ]
+     }
+    ],
+    "vowel_unattested": []
+   }
+  },
+  "errors": [],
+  "witnesses": [
+   {
+    "layer": 3,
+    "who": "الترمذي",
+    "verdict": "حسن غريب صحيح (بعد الفجر)",
+    "where": "الجامع 3474",
+    "evidence": "primary-text"
+   },
+   {
+    "layer": 3,
+    "who": "الترمذي",
+    "verdict": "حسن غريب (بعد المغرب)",
+    "where": "الجامع 3534",
+    "evidence": "primary-text"
+   },
+   {
+    "layer": 3,
+    "who": "الحاكم",
+    "verdict": "صحيح على شرط الشيخين (عشرًا مطلقًا)",
+    "where": "المستدرك 1845",
+    "evidence": "primary-text"
+   },
+   {
+    "layer": 2,
+    "who": "الإمام أحمد",
+    "verdict": "رواه بعد الصبح وبعد المغرب، ورواه «حين يصبح… فإن قالها حين يمسي فمثل ذلك» (قرينة)",
+    "where": "المسند",
+    "evidence": "primary-text"
+   }
+  ],
+  "refs": [
+   [
+    "جامع الترمذي",
+    "3474",
+    "ترقيم أحمد شاكر"
+   ],
+   [
+    "جامع الترمذي",
+    "3534",
+    "ترقيم أحمد شاكر"
+   ]
+  ],
+  "virtue": {
+   "text": "مَنْ قَالَ فِي دُبُرِ صَلاَةِ الْفَجْرِ وَهُوَ ثَانِي رِجْلَيْهِ قَبْلَ أَنْ يَتَكَلَّمَ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ عَشْرَ مَرَّاتٍ كُتِبَ لَهُ عَشْرُ حَسَنَاتٍ وَمُحِيَ عَنْهُ عَشْرُ سَيِّئَاتٍ وَرُفِعَ لَهُ عَشْرُ دَرَجَاتٍ وَكَانَ يَوْمَهُ ذَلِكَ فِي حِرْزٍ مِنْ كُلِّ مَكْرُوهٍ وَحَرْسٍ مِنَ الشَّيْطَانِ وَلَمْ يَنْبَغِ لِذَنْبٍ أَنْ يُدْرِكَهُ فِي ذَلِكَ الْيَوْمِ إِلاَّ الشِّرْكَ بِاللَّهِ",
+   "src": "hj_tirmidhi.json",
+   "unit": "idInBook=3558"
+  },
+  "virtue_evening": {
+   "text": "عَشْرَ مَرَّاتٍ عَلَى إِثْرِ الْمَغْرِبِ بَعَثَ اللَّهُ لَهُ مَسْلَحَةً يَحْفَظُونَهُ مِنَ الشَّيْطَانِ حَتَّى يُصْبِحَ وَكَتَبَ اللَّهُ لَهُ بِهَا عَشْرَ حَسَنَاتٍ مُوجِبَاتٍ وَمَحَا عَنْهُ عَشْرَ سَيِّئَاتٍ مُوبِقَاتٍ وَكَانَتْ لَهُ بِعَدْلِ عَشْرِ رِقَابٍ مُؤْمِنَاتٍ",
+   "src": "hj_tirmidhi.json",
+   "unit": "idInBook=3618"
+  }
+ },
+ {
+  "id": "sub100",
+  "texts": {
+   "morning": {
+    "text": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+    "src": "hj_muslim.json",
+    "unit": "idInBook=6678",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "hj_abudawud.json",
+      "unit": "idInBook=885",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_adab.json",
+      "unit": "idInBook=550",
+      "family": "hj_",
+      "strict_word_diffs": [
+       [
+        "الله",
+        "سبحان"
+       ],
+       [
+        "وبحمده",
+        "الله"
+       ],
+       [
+        "فإنها",
+        "وبحمده"
+       ]
+      ]
+     },
+     {
+      "file": "hj_bukhari.json",
+      "unit": "idInBook=6166",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_ibnmajah.json",
+      "unit": "idInBook=3542",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_malik.json",
+      "unit": "idInBook=499",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_nasai.json",
+      "unit": "idInBook=1623",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_tirmidhi.json",
+      "unit": "idInBook=3550",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_maliks-muwatta.csv",
+      "unit": "iwno=438",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_musnad-ahmad-ibn-hanbal.csv",
+      "unit": "iwno=5285",
+      "family": "iw_",
+      "strict_word_diffs": [
+       [
+        "الله",
+        "سبحان"
+       ],
+       [
+        "وبحمده",
+        "الله"
+       ],
+       [
+        "بواحدة",
+        "وبحمده"
+       ]
+      ]
+     },
+     {
+      "file": "iw_sahih-bukhari.csv",
+      "unit": "iwno=5926",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sahih-muslim.csv",
+      "unit": "iwno=749",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-abu-dawud.csv",
+      "unit": "iwno=751",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-al-nasai.csv",
+      "unit": "iwno=1600",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-al-tirmidhi.csv",
+      "unit": "iwno=3388",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-ibn-maja.csv",
+      "unit": "iwno=3796",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_abudawud_117359.txt",
+      "unit": "no=885",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_abudawud_1726.txt",
+      "unit": "no=885",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_adab.txt",
+      "unit": "no=548",
+      "family": "oi_",
+      "strict_word_diffs": [
+       [
+        "الله",
+        "سبحان"
+       ],
+       [
+        "وبحمده",
+        "الله"
+       ],
+       [
+        "فإنها",
+        "وبحمده"
+       ]
+      ]
+     },
+     {
+      "file": "oi_ahmad.txt",
+      "unit": "no=5544",
+      "family": "oi_",
+      "strict_word_diffs": [
+       [
+        "الله",
+        "سبحان"
+       ],
+       [
+        "وبحمده",
+        "الله"
+       ],
+       [
+        "بواحدة",
+        "وبحمده"
+       ]
+      ]
+     },
+     {
+      "file": "oi_bukhari.txt",
+      "unit": "no=6042",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_hakim.txt",
+      "unit": "no=154",
+      "family": "oi_",
+      "strict_word_diffs": [
+       [
+        "الله",
+        "سبحان"
+       ],
+       [
+        "وبحمده",
+        "الله"
+       ],
+       [
+        "فإنهما",
+        "وبحمده"
+       ]
+      ]
+     },
+     {
+      "file": "oi_hakim2.txt",
+      "unit": "no=154",
+      "family": "oi_",
+      "strict_word_diffs": [
+       [
+        "الله",
+        "سبحان"
+       ],
+       [
+        "وبحمده",
+        "الله"
+       ],
+       [
+        "فإنهما",
+        "وبحمده"
+       ]
+      ]
+     },
+     {
+      "file": "oi_muslim.txt",
+      "unit": "no=484",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_tirmidhi.txt",
+      "unit": "no=3466",
+      "family": "oi_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   },
+   "evening": {
+    "text": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+    "src": "hj_muslim.json",
+    "unit": "idInBook=6678",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "hj_abudawud.json",
+      "unit": "idInBook=885",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_adab.json",
+      "unit": "idInBook=550",
+      "family": "hj_",
+      "strict_word_diffs": [
+       [
+        "الله",
+        "سبحان"
+       ],
+       [
+        "وبحمده",
+        "الله"
+       ],
+       [
+        "فإنها",
+        "وبحمده"
+       ]
+      ]
+     },
+     {
+      "file": "hj_bukhari.json",
+      "unit": "idInBook=6166",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_ibnmajah.json",
+      "unit": "idInBook=3542",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_malik.json",
+      "unit": "idInBook=499",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_nasai.json",
+      "unit": "idInBook=1623",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_tirmidhi.json",
+      "unit": "idInBook=3550",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_maliks-muwatta.csv",
+      "unit": "iwno=438",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_musnad-ahmad-ibn-hanbal.csv",
+      "unit": "iwno=5285",
+      "family": "iw_",
+      "strict_word_diffs": [
+       [
+        "الله",
+        "سبحان"
+       ],
+       [
+        "وبحمده",
+        "الله"
+       ],
+       [
+        "بواحدة",
+        "وبحمده"
+       ]
+      ]
+     },
+     {
+      "file": "iw_sahih-bukhari.csv",
+      "unit": "iwno=5926",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sahih-muslim.csv",
+      "unit": "iwno=749",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-abu-dawud.csv",
+      "unit": "iwno=751",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-al-nasai.csv",
+      "unit": "iwno=1600",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-al-tirmidhi.csv",
+      "unit": "iwno=3388",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-ibn-maja.csv",
+      "unit": "iwno=3796",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_abudawud_117359.txt",
+      "unit": "no=885",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_abudawud_1726.txt",
+      "unit": "no=885",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_adab.txt",
+      "unit": "no=548",
+      "family": "oi_",
+      "strict_word_diffs": [
+       [
+        "الله",
+        "سبحان"
+       ],
+       [
+        "وبحمده",
+        "الله"
+       ],
+       [
+        "فإنها",
+        "وبحمده"
+       ]
+      ]
+     },
+     {
+      "file": "oi_ahmad.txt",
+      "unit": "no=5544",
+      "family": "oi_",
+      "strict_word_diffs": [
+       [
+        "الله",
+        "سبحان"
+       ],
+       [
+        "وبحمده",
+        "الله"
+       ],
+       [
+        "بواحدة",
+        "وبحمده"
+       ]
+      ]
+     },
+     {
+      "file": "oi_bukhari.txt",
+      "unit": "no=6042",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_hakim.txt",
+      "unit": "no=154",
+      "family": "oi_",
+      "strict_word_diffs": [
+       [
+        "الله",
+        "سبحان"
+       ],
+       [
+        "وبحمده",
+        "الله"
+       ],
+       [
+        "فإنهما",
+        "وبحمده"
+       ]
+      ]
+     },
+     {
+      "file": "oi_hakim2.txt",
+      "unit": "no=154",
+      "family": "oi_",
+      "strict_word_diffs": [
+       [
+        "الله",
+        "سبحان"
+       ],
+       [
+        "وبحمده",
+        "الله"
+       ],
+       [
+        "فإنهما",
+        "وبحمده"
+       ]
+      ]
+     },
+     {
+      "file": "oi_muslim.txt",
+      "unit": "no=484",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_tirmidhi.txt",
+      "unit": "no=3466",
+      "family": "oi_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   }
+  },
+  "errors": [],
+  "witnesses": [
+   {
+    "layer": 1,
+    "who": "مسلم",
+    "verdict": "أخرجه في الصحيح",
+    "where": "صحيح مسلم 2692",
+    "evidence": "primary-text"
+   },
+   {
+    "layer": 4,
+    "who": "ابن تيمية",
+    "verdict": "أورده للعمل",
+    "where": "الكلم الطيب 16",
+    "evidence": "primary-text: OpenITI"
+   }
+  ],
+  "refs": [
+   [
+    "صحيح مسلم",
+    "2692",
+    "ترقيم محمد فؤاد عبد الباقي"
+   ]
+  ],
+  "virtue": {
+   "text": "لَمْ يَأْتِ أَحَدٌ يَوْمَ الْقِيَامَةِ بِأَفْضَلَ مِمَّا جَاءَ بِهِ إِلاَّ أَحَدٌ قَالَ مِثْلَ مَا قَالَ أَوْ زَادَ عَلَيْهِ",
+   "src": "hj_muslim.json",
+   "unit": "idInBook=6678"
+  }
+ },
+ {
+  "id": "kalimat",
+  "texts": {
+   "evening": {
+    "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+    "src": "hj_tirmidhi.json",
+    "unit": "idInBook=3689",
+    "derived": null,
+    "basis": null,
+    "derive_or_vowelize_notes": null,
+    "cross_check": [
+     {
+      "file": "hj_abudawud.json",
+      "unit": "idInBook=3899",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_darimi.json",
+      "unit": "idInBook=1948",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_ibnmajah.json",
+      "unit": "idInBook=3254",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_malik.json",
+      "unit": "idInBook=1867",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "hj_muslim.json",
+      "unit": "idInBook=6711",
+      "family": "hj_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_maliks-muwatta.csv",
+      "unit": "iwno=1498",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_musnad-ahmad-ibn-hanbal.csv",
+      "unit": "iwno=7557",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sahih-muslim.csv",
+      "unit": "iwno=4881",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-abu-dawud.csv",
+      "unit": "iwno=3399",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-al-tirmidhi.csv",
+      "unit": "iwno=3359",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "iw_sunan-ibn-maja.csv",
+      "unit": "iwno=3509",
+      "family": "iw_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_abudawud_117359.txt",
+      "unit": "no=3898",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_abudawud_1726.txt",
+      "unit": "no=3898",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_ahmad.txt",
+      "unit": "no=7898",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_hakim.txt",
+      "unit": "no=8280",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_hakim2.txt",
+      "unit": "no=8280",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_muslim.txt",
+      "unit": "no=2708",
+      "family": "oi_",
+      "strict_word_diffs": []
+     },
+     {
+      "file": "oi_tirmidhi.txt",
+      "unit": "no=3437",
+      "family": "oi_",
+      "strict_word_diffs": []
+     }
+    ],
+    "vowel_unattested": []
+   }
+  },
+  "errors": [],
+  "witnesses": [
+   {
+    "layer": 3,
+    "who": "الترمذي",
+    "verdict": "حسن",
+    "where": "الجامع",
+    "evidence": "primary-text"
+   },
+   {
+    "layer": 3,
+    "who": "الحاكم",
+    "verdict": "صحيح على شرط مسلم",
+    "where": "المستدرك 8280",
+    "evidence": "primary-text"
+   }
+  ],
+  "refs": [
+   [
+    "جامع الترمذي",
+    "3604",
+    "ترقيم أحمد شاكر — 3437 في طبعات أخرى"
+   ]
+  ],
+  "virtue": {
+   "text": "لَمْ يَضُرَّهُ حُمَةٌ تِلْكَ اللَّيْلَةَ",
+   "src": "hj_tirmidhi.json",
+   "unit": "idInBook=3689"
+  }
+ }
+]

@@ -1,0 +1,219 @@
+[
+ {
+  "file": "hj_abudawud.json",
+  "sha256": "7bfced5699eed170bd996601f810863b8fb171c48f093925de4c54e4d194a0bd",
+  "bytes": 7876724,
+  "origin": "https://raw.githubusercontent.com/AhmedBaset/hadith-json/v1.2.0/db/by_book/…",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "hj_adab.json",
+  "sha256": "86a6a96da10c109ccd38316768435e585919d99dc0fd1eaff0bd2081aaeab7a5",
+  "bytes": 1751195,
+  "origin": "https://raw.githubusercontent.com/AhmedBaset/hadith-json/v1.2.0/db/by_book/…",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "hj_ahmed.json",
+  "sha256": "d889aedc76563439a230d0b557d2059b29de169ed310a064a92638dc84566d32",
+  "bytes": 2377018,
+  "origin": "https://raw.githubusercontent.com/AhmedBaset/hadith-json/v1.2.0/db/by_book/…",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "hj_bukhari.json",
+  "sha256": "8b0038db684b9a37efe2f047627c8076496b2a6d05bff576272de17b6da699f7",
+  "bytes": 12750789,
+  "origin": "https://raw.githubusercontent.com/AhmedBaset/hadith-json/v1.2.0/db/by_book/…",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "hj_darimi.json",
+  "sha256": "45ec3ac92b072287e6c7451084f55f50a2676e0eab2ec165c4ffecfa57f41d2a",
+  "bytes": 3054859,
+  "origin": "https://raw.githubusercontent.com/AhmedBaset/hadith-json/v1.2.0/db/by_book/…",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "hj_ibnmajah.json",
+  "sha256": "081fb0e9b715c0b9e67de8d6a88276b80f88ec48517e3564b7bd9e8ff9a2312f",
+  "bytes": 5723671,
+  "origin": "https://raw.githubusercontent.com/AhmedBaset/hadith-json/v1.2.0/db/by_book/…",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "hj_malik.json",
+  "sha256": "cce1c43c7d07a3f4d43a8dea1476ce7eabfbf8698b05980b827b134ebb0ef5da",
+  "bytes": 3266656,
+  "origin": "https://raw.githubusercontent.com/AhmedBaset/hadith-json/v1.2.0/db/by_book/…",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "hj_muslim.json",
+  "sha256": "530ed720dea65c7eb4d6ebfef86e9be22ed284f3cb2d33e33d1d66c8318fd24f",
+  "bytes": 11453533,
+  "origin": "https://raw.githubusercontent.com/AhmedBaset/hadith-json/v1.2.0/db/by_book/…",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "hj_nasai.json",
+  "sha256": "07c94b52058c781943cfc0f2ddf15af5877c0e134e71b286d40f14aaeb67e7ce",
+  "bytes": 7886749,
+  "origin": "https://raw.githubusercontent.com/AhmedBaset/hadith-json/v1.2.0/db/by_book/…",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "hj_tirmidhi.json",
+  "sha256": "e6fa74f574f6f5e6b4d90bef77e00e672af5ee92901a1eb8da99eefb8858daa1",
+  "bytes": 7657978,
+  "origin": "https://raw.githubusercontent.com/AhmedBaset/hadith-json/v1.2.0/db/by_book/…",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "iw_maliks-muwatta.csv",
+  "sha256": "d2a32215db088f82a7edd82da8a3789a5d9d1d0310292c1c3c266cfa50ceda24",
+  "bytes": 12180533,
+  "origin": "https://raw.githubusercontent.com/ceefour/hadith-islamware/master/…",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "iw_musnad-ahmad-ibn-hanbal.csv",
+  "sha256": "ed8bdde3bd0b95b5127427961b98638bb9c62b0ba963bf11237c4ea43e995de4",
+  "bytes": 28662413,
+  "origin": "https://raw.githubusercontent.com/ceefour/hadith-islamware/master/…",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "iw_sahih-bukhari.csv",
+  "sha256": "264f9d50c017e962a35003c8f48d60bee1d2b6995f6d94c1928c4b4115393bf8",
+  "bytes": 47042274,
+  "origin": "https://raw.githubusercontent.com/ceefour/hadith-islamware/master/…",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "iw_sahih-muslim.csv",
+  "sha256": "daca57bca37ee4025c7642c8d1a904e529d340998e9e9f6c2860cdf5c80e1dda",
+  "bytes": 18718547,
+  "origin": "https://raw.githubusercontent.com/ceefour/hadith-islamware/master/…",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "iw_sunan-abu-dawud.csv",
+  "sha256": "df00585e42cd52076089ce14328fa40fd70524a1056068acfdae84b40746d000",
+  "bytes": 23649806,
+  "origin": "https://raw.githubusercontent.com/ceefour/hadith-islamware/master/…",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "iw_sunan-al-nasai.csv",
+  "sha256": "ce17b35e31e4041dfb60b09b24e37bcb07658c62c9b2acbd86e56f9e190bd3ac",
+  "bytes": 9042025,
+  "origin": "https://raw.githubusercontent.com/ceefour/hadith-islamware/master/…",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "iw_sunan-al-tirmidhi.csv",
+  "sha256": "c6fe2074d34204b60fe25da8acf9bffcc7b425fea9a643c23f3a425c061abd1b",
+  "bytes": 28477084,
+  "origin": "https://raw.githubusercontent.com/ceefour/hadith-islamware/master/…",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "iw_sunan-ibn-maja.csv",
+  "sha256": "e4898fcf0091573ba4dba3d0674360e26bc6baa394d99e21dfc9b2a03e02d72f",
+  "bytes": 7972901,
+  "origin": "https://raw.githubusercontent.com/ceefour/hadith-islamware/master/…",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "oi_abudawud_117359.txt",
+  "sha256": "997e1e700d4969f03251b83d019bb72d3ba2baa2d63f420fe1bfaf7c43b58c32",
+  "bytes": 3753828,
+  "origin": "OpenITI/0275AH/.../0275AbuDawudSijistani.Sunan.Shamela0117359-ara1",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "oi_abudawud_1726.txt",
+  "sha256": "f153a439d58e7fbeded321cd6ba9cba3b5402c5d3b3286ca3dde9b620d6feef6",
+  "bytes": 3398133,
+  "origin": "OpenITI/0275AH/.../0275AbuDawudSijistani.Sunan.Shamela0001726-ara1",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "oi_adab.txt",
+  "sha256": "114f122aa941b307413036ea9e05387fc08fd658e6b7f2744715cd58443cbd83",
+  "bytes": 704485,
+  "origin": "OpenITI/0275AH/.../0256Bukhari.AdabMufrad.JK000011-ara1",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "oi_ahmad.txt",
+  "sha256": "00ee0f74327d83af587153983d04ad45367fea42338566c82e871df30c2ceaa6",
+  "bytes": 15695392,
+  "origin": "OpenITI/0250AH/.../0241IbnHanbal.Musnad.Shamela0025794-ara1.mARkdown",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "oi_bukhari.txt",
+  "sha256": "69e95684acfde24171d29dd7ba43ff2c8f9b54ade5e3ab0a73899c06671082b7",
+  "bytes": 5524762,
+  "origin": "OpenITI/0275AH/.../0256Bukhari.Sahih.JK000110-ara1.completed",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "oi_hakim.txt",
+  "sha256": "f25343f28b322307c0faeb7f23eebef3fc0d3fbcb9448bd507706ae4e81eed08",
+  "bytes": 7371916,
+  "origin": "OpenITI/0425AH/.../0405HakimNaysaburi.Mustadrak.JK000467-ara1",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "oi_hakim2.txt",
+  "sha256": "30fa11c678e8f4c02196ff8b683558028b6cd564f615c9644a94375afa9cde08",
+  "bytes": 8400534,
+  "origin": "OpenITI/0425AH/.../0405HakimNaysaburi.Mustadrak.Shamela0002266-ara1",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "oi_muslim.txt",
+  "sha256": "8126f063f53504b68d6e9e133cec049c10acf498c501f5f4897013efc1e56d9e",
+  "bytes": 4933663,
+  "origin": "OpenITI/0275AH/.../0261Muslim.Sahih.Shamela0001727-ara1.mARkdown",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "oi_tirmidhi.txt",
+  "sha256": "5bc99d3d942ceaa729a83c11389016d940ae11fb0b641a4e012c743f9e44b647",
+  "bytes": 3482486,
+  "origin": "OpenITI/0300AH/.../0279Tirmidhi.Sunan.JK000140-ara1.completed",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "hafsData_v18.json",
+  "sha256": "5d8bb91726e482839d0057633cb1973031e4d706fa9604eea5e08892f20ba140",
+  "bytes": 3582144,
+  "origin": "https://raw.githubusercontent.com/thetruetruth/quran-data-kfgqpc/main/hafs/data/hafsData_v18.json",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "hafs_smart_v8.json",
+  "sha256": "0f7fa7edfb99c7c2b46082efd02d896de35369bcea6f3043b1389d1dc2375d13",
+  "bytes": 4192442,
+  "origin": "",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "quran-uthmani-nuqayah.txt",
+  "sha256": "0a5926f8e27b8961e619f2d473db9c5466186ab2b56207c964a043336b174a7d",
+  "bytes": 1371190,
+  "origin": "https://raw.githubusercontent.com/nuqayah/quran-text/master/quran-uthmani.txt",
+  "fetched": "2026-11-30"
+ },
+ {
+  "file": "kt.txt (الكلم الطيب)",
+  "sha256": "57597832fc25b7dce588472b26ff38bd66d81f51f89ad884c4fb91ed23bd6243",
+  "bytes": 84240,
+  "origin": "OpenITI/0750AH/.../0728IbnTaymiyya.KalimTayyib.JK001440-ara1",
+  "fetched": "2026-11-30"
+ }
+]

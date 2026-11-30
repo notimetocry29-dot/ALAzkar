@@ -1,0 +1,22 @@
+[
+ {
+  "where": "muawwidhat:virtue",
+  "from": "ىْ",
+  "to": "يْ"
+ },
+ {
+  "where": "mulk:evening",
+  "from": "ىْ",
+  "to": "يْ"
+ },
+ {
+  "where": "sayyid:morning",
+  "from": "ىَّ",
+  "to": "يَّ"
+ },
+ {
+  "where": "sayyid:evening",
+  "from": "ىَّ",
+  "to": "يَّ"
+ }
+]

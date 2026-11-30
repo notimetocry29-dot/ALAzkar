@@ -1,0 +1,944 @@
+{
+ "_note": "Anchors below are SEARCH KEYS only (letters, no tashkeel). Every displayed character is copied by tools/build.py from the source unit named here. Nothing in this file is displayed.",
+ "items": [
+  {
+   "id": "kursi",
+   "title": "آية الكرسي",
+   "periods": [
+    "morning",
+    "evening"
+   ],
+   "count": 1,
+   "quran": {
+    "sura": 2,
+    "ayat": [
+     255
+    ]
+   },
+   "virtue": {
+    "src": "oi_hakim.txt",
+    "unit": "no=2064",
+    "start": "إذا قرأتها غدوة",
+    "end": "صدق الخبيث"
+   },
+   "source_display": "رواه الحاكم والنسائي في الكبرى وابن حبان",
+   "refs": [
+    [
+     "المستدرك للحاكم",
+     "2064",
+     "طبعة جامع الكبير JK000467"
+    ]
+   ],
+   "witnesses": [
+    {
+     "layer": 3,
+     "who": "الحاكم",
+     "verdict": "صحيح الإسناد",
+     "where": "المستدرك 2064",
+     "evidence": "primary-text"
+    },
+    {
+     "layer": 3,
+     "who": "ابن حبان",
+     "verdict": "أخرجه في صحيحه",
+     "where": "صحيح ابن حبان 784",
+     "evidence": "secondary: الدرر السنية (تخريج صحيح الترغيب 662)"
+    },
+    {
+     "layer": 4,
+     "who": "المنذري",
+     "verdict": "جوّد إسناده",
+     "where": "الترغيب والترهيب",
+     "evidence": "secondary: الكلم الطيب (kalemtayeb.com)"
+    }
+   ]
+  },
+  {
+   "id": "muawwidhat",
+   "title": "الإخلاص والمعوذتان",
+   "periods": [
+    "morning",
+    "evening"
+   ],
+   "count": 3,
+   "quran": {
+    "sura": [
+     112,
+     113,
+     114
+    ],
+    "basmala": true
+   },
+   "virtue": {
+    "src": "hj_abudawud.json",
+    "unit": "idInBook=5084",
+    "start": "قل هو الله أحد",
+    "end": "تكفيك من كل شيء"
+   },
+   "source_display": "رواه أبو داود والترمذي",
+   "refs": [
+    [
+     "سنن أبي داود",
+     "5082",
+     "ترقيم محيي الدين عبد الحميد"
+    ],
+    [
+     "جامع الترمذي",
+     "3575",
+     "ترقيم أحمد شاكر"
+    ]
+   ],
+   "witnesses": [
+    {
+     "layer": 3,
+     "who": "الترمذي",
+     "verdict": "حسن صحيح غريب",
+     "where": "الجامع 3575",
+     "evidence": "primary-text"
+    },
+    {
+     "layer": 4,
+     "who": "ابن تيمية",
+     "verdict": "أورده للعمل",
+     "where": "الكلم الطيب 18",
+     "evidence": "primary-text: OpenITI"
+    }
+   ]
+  },
+  {
+   "id": "mulk",
+   "title": "أمسينا وأمسى الملك لله",
+   "periods": [
+    "evening"
+   ],
+   "count": 1,
+   "text": {
+    "evening": {
+     "parts": [
+      {
+       "src": "hj_muslim.json",
+       "unit": "idInBook=6740",
+       "start": "أمسينا وأمسى الملك لله",
+       "end": "وحده لا شريك له"
+      },
+      {
+       "src": "hj_muslim.json",
+       "unit": "idInBook=6740",
+       "start": "له الملك وله الحمد وهو",
+       "end": "وعذاب في القبر"
+      }
+     ],
+     "src": "hj_muslim.json",
+     "unit": "idInBook=6740",
+     "join_note": "حُذف قول الراوي «قال: أُراه قال فيهن» بين الجملتين، والباقي بنصه"
+    }
+   },
+   "source_display": "رواه مسلم",
+   "refs": [
+    [
+     "صحيح مسلم",
+     "2723",
+     "ترقيم محمد فؤاد عبد الباقي"
+    ]
+   ],
+   "witnesses": [
+    {
+     "layer": 1,
+     "who": "مسلم",
+     "verdict": "أخرجه في الصحيح",
+     "where": "صحيح مسلم 2723",
+     "evidence": "primary-text"
+    },
+    {
+     "layer": 4,
+     "who": "ابن تيمية",
+     "verdict": "أورده للعمل",
+     "where": "الكلم الطيب 17",
+     "evidence": "primary-text: OpenITI"
+    }
+   ],
+   "period_note": "بقرار أحمد (30 نوفمبر 2026): الذكر يظهر في الفترة اللي نص روايتها صريح فقط، من غير تبديل كلمة الوقت."
+  },
+  {
+   "id": "bika",
+   "title": "اللهم بك أصبحنا / اللهم بك أمسينا",
+   "periods": [
+    "morning",
+    "evening"
+   ],
+   "count": 1,
+   "text": {
+    "morning": {
+     "src": "iw_musnad-ahmad-ibn-hanbal.csv",
+     "unit": "iwno=8295",
+     "start": "اللهم بك أصبحنا",
+     "end": "وإليك المصير"
+    },
+    "evening": {
+     "src": "hj_tirmidhi.json",
+     "unit": "idInBook=3475",
+     "start": "اللهم بك أمسينا",
+     "end": "وإليك النشور"
+    }
+   },
+   "alt": {
+    "label": "لفظ ابن تيمية في الكلم الطيب والبخاري في الأدب المفرد — لا يظهر في التطبيق (اختار أحمد رواية الإمام أحمد)",
+    "morning": {
+     "src": "hj_adab.json",
+     "unit": "idInBook=1202",
+     "start": "اللهم بك أصبحنا",
+     "end": "وإليك النشور"
+    },
+    "evening": {
+     "src": "hj_adab.json",
+     "unit": "idInBook=1202",
+     "start": "اللهم بك أمسينا",
+     "end": "وإليك المصير"
+    }
+   },
+   "source_display": "رواه أحمد والترمذي",
+   "refs": [
+    [
+     "مسند أحمد",
+     "8295",
+     "ترقيم إسلام وير"
+    ],
+    [
+     "جامع الترمذي",
+     "3391",
+     "ترقيم أحمد شاكر"
+    ]
+   ],
+   "witnesses": [
+    {
+     "layer": 2,
+     "who": "الإمام أحمد",
+     "verdict": "رواه في المسند (قرينة)",
+     "where": "المسند",
+     "evidence": "primary-text"
+    },
+    {
+     "layer": 3,
+     "who": "الترمذي",
+     "verdict": "حسن",
+     "where": "الجامع 3391",
+     "evidence": "primary-text"
+    },
+    {
+     "layer": 4,
+     "who": "ابن تيمية",
+     "verdict": "أورده للعمل",
+     "where": "الكلم الطيب 19",
+     "evidence": "primary-text: OpenITI"
+    }
+   ]
+  },
+  {
+   "id": "sayyid",
+   "title": "سيد الاستغفار",
+   "periods": [
+    "morning",
+    "evening"
+   ],
+   "count": 1,
+   "text": {
+    "both": {
+     "src": "hj_bukhari.json",
+     "unit": "idInBook=6069",
+     "start": "اللهم أنت ربي",
+     "end": "يغفر الذنوب إلا أنت"
+    }
+   },
+   "virtue": {
+    "src": "hj_bukhari.json",
+    "unit": "idInBook=6069",
+    "start": "ومن قالها من النهار",
+    "end": "قبل أن يصبح فهو من أهل الجنة"
+   },
+   "source_display": "رواه البخاري",
+   "refs": [
+    [
+     "صحيح البخاري",
+     "6306",
+     "ترقيم محمد فؤاد عبد الباقي"
+    ]
+   ],
+   "witnesses": [
+    {
+     "layer": 1,
+     "who": "البخاري",
+     "verdict": "أخرجه في الصحيح",
+     "where": "صحيح البخاري 6306",
+     "evidence": "primary-text"
+    }
+   ]
+  },
+  {
+   "id": "alim",
+   "title": "اللهم عالم الغيب والشهادة",
+   "periods": [
+    "morning",
+    "evening"
+   ],
+   "count": 1,
+   "text": {
+    "both": {
+     "src": "hj_tirmidhi.json",
+     "unit": "idInBook=3476",
+     "start": "اللهم عالم الغيب",
+     "end": "الشيطان وشركه"
+    }
+   },
+   "virtue": {
+    "src": "hj_tirmidhi.json",
+    "unit": "idInBook=3476",
+    "start": "قله إذا أصبحت",
+    "end": "أخذت مضجعك"
+   },
+   "source_display": "رواه أبو داود والترمذي",
+   "refs": [
+    [
+     "جامع الترمذي",
+     "3392",
+     "ترقيم أحمد شاكر"
+    ],
+    [
+     "سنن أبي داود",
+     "5067",
+     "ترقيم محيي الدين عبد الحميد"
+    ]
+   ],
+   "witnesses": [
+    {
+     "layer": 3,
+     "who": "الترمذي",
+     "verdict": "حسن صحيح",
+     "where": "الجامع 3392",
+     "evidence": "primary-text"
+    },
+    {
+     "layer": 3,
+     "who": "الحاكم",
+     "verdict": "صحيح الإسناد",
+     "where": "المستدرك 1892",
+     "evidence": "primary-text"
+    },
+    {
+     "layer": 4,
+     "who": "ابن تيمية",
+     "verdict": "أورده للعمل",
+     "where": "الكلم الطيب 21",
+     "evidence": "primary-text: OpenITI"
+    }
+   ]
+  },
+  {
+   "id": "bismillah",
+   "title": "بسم الله الذي لا يضر مع اسمه شيء",
+   "periods": [
+    "morning",
+    "evening"
+   ],
+   "count": 3,
+   "text": {
+    "both": {
+     "src": "hj_tirmidhi.json",
+     "unit": "idInBook=3472",
+     "start": "بسم الله الذي لا يضر",
+     "end": "وهو السميع العليم"
+    }
+   },
+   "virtue": {
+    "src": "hj_abudawud.json",
+    "unit": "idInBook=5090",
+    "start": "ثلاث مرات لم تصبه",
+    "end": "حتى يمسي"
+   },
+   "source_display": "رواه أبو داود والترمذي",
+   "refs": [
+    [
+     "جامع الترمذي",
+     "3388",
+     "ترقيم أحمد شاكر"
+    ],
+    [
+     "سنن أبي داود",
+     "5088",
+     "ترقيم محيي الدين عبد الحميد"
+    ]
+   ],
+   "witnesses": [
+    {
+     "layer": 3,
+     "who": "الترمذي",
+     "verdict": "حسن صحيح غريب",
+     "where": "الجامع 3388",
+     "evidence": "primary-text"
+    },
+    {
+     "layer": 3,
+     "who": "الحاكم",
+     "verdict": "صحيح الإسناد",
+     "where": "المستدرك 1895",
+     "evidence": "primary-text"
+    },
+    {
+     "layer": 4,
+     "who": "ابن تيمية",
+     "verdict": "أورده للعمل",
+     "where": "الكلم الطيب 22",
+     "evidence": "primary-text: OpenITI"
+    }
+   ]
+  },
+  {
+   "id": "afiya",
+   "title": "اللهم إني أسألك العافية",
+   "periods": [
+    "morning",
+    "evening"
+   ],
+   "count": 1,
+   "text": {
+    "both": {
+     "src": "iw_musnad-ahmad-ibn-hanbal.csv",
+     "unit": "iwno=4554",
+     "start": "اللهم إني أسألك العافية",
+     "end": "أن أغتال من تحتي"
+    }
+   },
+   "source_display": "رواه أحمد وأبو داود",
+   "refs": [
+    [
+     "مسند أحمد",
+     "4554",
+     "ترقيم إسلام وير"
+    ],
+    [
+     "سنن أبي داود",
+     "5074",
+     "ترقيم محيي الدين عبد الحميد"
+    ]
+   ],
+   "witnesses": [
+    {
+     "layer": 2,
+     "who": "الإمام أحمد",
+     "verdict": "رواه في المسند (قرينة)",
+     "where": "المسند",
+     "evidence": "primary-text"
+    },
+    {
+     "layer": 3,
+     "who": "الحاكم",
+     "verdict": "صحيح الإسناد (من طريق الإمام أحمد)",
+     "where": "المستدرك 1902",
+     "evidence": "primary-text"
+    },
+    {
+     "layer": 4,
+     "who": "ابن تيمية",
+     "verdict": "أورده للعمل",
+     "where": "الكلم الطيب 23",
+     "evidence": "primary-text: OpenITI"
+    }
+   ]
+  },
+  {
+   "id": "ashhad",
+   "title": "اللهم إني أصبحت أشهدك",
+   "periods": [
+    "morning"
+   ],
+   "count": 4,
+   "text": {
+    "morning": {
+     "src": "hj_abudawud.json",
+     "unit": "idInBook=5071",
+     "start": "اللهم إني أصبحت أشهدك",
+     "end": "عبدك ورسولك"
+    }
+   },
+   "virtue": {
+    "src": "hj_abudawud.json",
+    "unit": "idInBook=5071",
+    "start": "أعتق الله ربعه",
+    "end": "أعتقه الله من النار"
+   },
+   "source_display": "رواه أبو داود",
+   "refs": [
+    [
+     "سنن أبي داود",
+     "5069",
+     "ترقيم محيي الدين عبد الحميد"
+    ]
+   ],
+   "witnesses": [
+    {
+     "layer": 4,
+     "who": "ابن تيمية",
+     "verdict": "أورده للعمل",
+     "where": "الكلم الطيب 25 (طبعة الألباني)",
+     "evidence": "secondary: الدرر السنية"
+    },
+    {
+     "layer": 4,
+     "who": "ابن حجر",
+     "verdict": "حسّنه بمجموع طريقيه (5069 و5078)",
+     "where": "نتائج الأفكار 2/357",
+     "evidence": "secondary: تحقيق الأرناؤوط لسنن أبي داود"
+    }
+   ],
+   "period_note": "بقرار أحمد (30 نوفمبر 2026): الذكر يظهر في الفترة اللي نص روايتها صريح فقط، من غير تبديل كلمة الوقت."
+  },
+  {
+   "id": "nima",
+   "title": "اللهم ما أصبح بي من نعمة",
+   "periods": [
+    "morning"
+   ],
+   "count": 1,
+   "text": {
+    "morning": {
+     "src": "hj_abudawud.json",
+     "unit": "idInBook=5075",
+     "start": "اللهم ما أصبح بي من نعمة",
+     "end": "ولك الشكر"
+    }
+   },
+   "virtue": {
+    "src": "hj_abudawud.json",
+    "unit": "idInBook=5075",
+    "start": "فقد أدى شكر يومه",
+    "end": "شكر ليلته"
+   },
+   "source_display": "رواه أبو داود",
+   "refs": [
+    [
+     "سنن أبي داود",
+     "5073",
+     "ترقيم محيي الدين عبد الحميد"
+    ]
+   ],
+   "witnesses": [
+    {
+     "layer": 4,
+     "who": "ابن تيمية",
+     "verdict": "أورده للعمل",
+     "where": "الكلم الطيب 26 (طبعة الألباني)",
+     "evidence": "secondary: الدرر السنية"
+    },
+    {
+     "layer": 3,
+     "who": "ابن حبان",
+     "verdict": "أخرجه في صحيحه",
+     "where": "صحيح ابن حبان 861",
+     "evidence": "secondary: نص الحديث في صحيح ابن حبان 861 (ترقيم الرسالة) منقول في موقعين مستقلين: islamicurdubooks.com وen.tohed.com — من طريق عبد الله بن عنبسة عن ابن عباس، وفيه زيادة «أو بأحد من خلقك»"
+    }
+   ],
+   "period_note": "بقرار أحمد (30 نوفمبر 2026): الذكر يظهر في الفترة اللي نص روايتها صريح فقط، من غير تبديل كلمة الوقت."
+  },
+  {
+   "id": "radit",
+   "title": "رضيت بالله ربًا",
+   "periods": [
+    "morning",
+    "evening"
+   ],
+   "count": 3,
+   "text": {
+    "both": {
+     "src": "iw_musnad-ahmad-ibn-hanbal.csv",
+     "unit": "iwno=18200",
+     "start": "رضيت بالله ربا",
+     "end": "وبمحمد نبيا"
+    }
+   },
+   "virtue": {
+    "src": "iw_musnad-ahmad-ibn-hanbal.csv",
+    "unit": "iwno=18200",
+    "start": "كان حقا على الله",
+    "end": "يوم القيامة"
+   },
+   "source_display": "رواه أحمد",
+   "refs": [
+    [
+     "مسند أحمد",
+     "18200",
+     "ترقيم إسلام وير"
+    ]
+   ],
+   "witnesses": [
+    {
+     "layer": 2,
+     "who": "الإمام أحمد",
+     "verdict": "رواه في المسند من عدة طرق، وفيها العدد ثلاثًا (قرينة)",
+     "where": "المسند",
+     "evidence": "primary-text"
+    },
+    {
+     "layer": 3,
+     "who": "الحاكم",
+     "verdict": "صحيح الإسناد (رواه من طريق الإمام أحمد)",
+     "where": "المستدرك 1905",
+     "evidence": "primary-text"
+    },
+    {
+     "layer": 3,
+     "who": "الترمذي",
+     "verdict": "حسن غريب (من حديث ثوبان، المساء)",
+     "where": "الجامع 3389",
+     "evidence": "primary-text"
+    }
+   ]
+  },
+  {
+   "id": "yahayy",
+   "title": "يا حي يا قيوم",
+   "periods": [
+    "morning",
+    "evening"
+   ],
+   "count": 1,
+   "text": {
+    "both": {
+     "src": "oi_hakim.txt",
+     "unit": "no=2000",
+     "start": "يا حي يا قيوم",
+     "end": "طرفة عين",
+     "vowelize": true
+    }
+   },
+   "source_display": "رواه النسائي في عمل اليوم والليلة والحاكم",
+   "refs": [
+    [
+     "المستدرك للحاكم",
+     "2000",
+     "طبعة جامع الكبير JK000467"
+    ]
+   ],
+   "witnesses": [
+    {
+     "layer": 3,
+     "who": "الحاكم",
+     "verdict": "صحيح على شرط الشيخين",
+     "where": "المستدرك 2000",
+     "evidence": "primary-text"
+    },
+    {
+     "layer": 4,
+     "who": "المنذري",
+     "verdict": "إسناده صحيح",
+     "where": "الترغيب والترهيب 1/313",
+     "evidence": "secondary: islamqa"
+    }
+   ]
+  },
+  {
+   "id": "fitra",
+   "title": "أصبحنا على فطرة الإسلام",
+   "periods": [
+    "morning"
+   ],
+   "count": 1,
+   "text": {
+    "morning": {
+     "src": "oi_ahmad.txt",
+     "unit": "no=15363",
+     "start": "أصبحنا على فطرة",
+     "end": "من المشركين",
+     "vowelize": true
+    }
+   },
+   "source_display": "رواه أحمد",
+   "refs": [
+    [
+     "مسند أحمد",
+     "15363",
+     "طبعة الرسالة (الأرنؤوط)"
+    ],
+    [
+     "مسند أحمد",
+     "15360",
+     "طبعة الرسالة — بلفظ الصباح فقط"
+    ]
+   ],
+   "witnesses": [
+    {
+     "layer": 2,
+     "who": "الإمام أحمد",
+     "verdict": "رواه في المسند (قرينة)",
+     "where": "المسند",
+     "evidence": "primary-text"
+    },
+    {
+     "layer": 4,
+     "who": "النووي",
+     "verdict": "إسناده صحيح",
+     "where": "الأذكار 113",
+     "evidence": "secondary: الدرر/surahquran"
+    },
+    {
+     "layer": 4,
+     "who": "ابن حجر",
+     "verdict": "حسن",
+     "where": "نتائج الأفكار 2/401",
+     "evidence": "secondary: الدرر السنية"
+    }
+   ],
+   "period_note": "بقرار أحمد (30 نوفمبر 2026): الذكر يظهر في الفترة اللي نص روايتها صريح فقط، من غير تبديل كلمة الوقت."
+  },
+  {
+   "id": "adad",
+   "title": "سبحان الله وبحمده عدد خلقه",
+   "periods": [
+    "morning"
+   ],
+   "count": 3,
+   "text": {
+    "morning": {
+     "src": "hj_muslim.json",
+     "unit": "idInBook=6745",
+     "start": "سبحان الله وبحمده عدد خلقه",
+     "end": "ومداد كلماته"
+    }
+   },
+   "virtue": {
+    "src": "hj_muslim.json",
+    "unit": "idInBook=6745",
+    "start": "لقد قلت بعدك",
+    "end": "لوزنتهن"
+   },
+   "source_display": "رواه مسلم",
+   "refs": [
+    [
+     "صحيح مسلم",
+     "2726",
+     "ترقيم محمد فؤاد عبد الباقي"
+    ]
+   ],
+   "witnesses": [
+    {
+     "layer": 1,
+     "who": "مسلم",
+     "verdict": "أخرجه في الصحيح",
+     "where": "صحيح مسلم 2726",
+     "evidence": "primary-text"
+    }
+   ]
+  },
+  {
+   "id": "tahlil10",
+   "title": "لا إله إلا الله وحده لا شريك له (عشرًا)",
+   "periods": [
+    "morning",
+    "evening"
+   ],
+   "count": 10,
+   "text": {
+    "morning": {
+     "src": "hj_tirmidhi.json",
+     "unit": "idInBook=3558",
+     "start": "لا إله إلا الله وحده",
+     "end": "على كل شيء قدير"
+    },
+    "evening": {
+     "src": "hj_tirmidhi.json",
+     "unit": "idInBook=3618",
+     "start": "لا إله إلا الله وحده",
+     "end": "على كل شيء قدير"
+    }
+   },
+   "virtue": {
+    "src": "hj_tirmidhi.json",
+    "unit": "idInBook=3558",
+    "start": "من قال في دبر صلاة الفجر",
+    "end": "إلا الشرك بالله"
+   },
+   "virtue_evening": {
+    "src": "hj_tirmidhi.json",
+    "unit": "idInBook=3618",
+    "start": "عشر مرات على إثر المغرب",
+    "end": "عشر رقاب مؤمنات"
+   },
+   "source_display": "رواه الترمذي",
+   "refs": [
+    [
+     "جامع الترمذي",
+     "3474",
+     "ترقيم أحمد شاكر"
+    ],
+    [
+     "جامع الترمذي",
+     "3534",
+     "ترقيم أحمد شاكر"
+    ]
+   ],
+   "witnesses": [
+    {
+     "layer": 3,
+     "who": "الترمذي",
+     "verdict": "حسن غريب صحيح (بعد الفجر)",
+     "where": "الجامع 3474",
+     "evidence": "primary-text"
+    },
+    {
+     "layer": 3,
+     "who": "الترمذي",
+     "verdict": "حسن غريب (بعد المغرب)",
+     "where": "الجامع 3534",
+     "evidence": "primary-text"
+    },
+    {
+     "layer": 3,
+     "who": "الحاكم",
+     "verdict": "صحيح على شرط الشيخين (عشرًا مطلقًا)",
+     "where": "المستدرك 1845",
+     "evidence": "primary-text"
+    },
+    {
+     "layer": 2,
+     "who": "الإمام أحمد",
+     "verdict": "رواه بعد الصبح وبعد المغرب، ورواه «حين يصبح… فإن قالها حين يمسي فمثل ذلك» (قرينة)",
+     "where": "المسند",
+     "evidence": "primary-text"
+    }
+   ]
+  },
+  {
+   "id": "sub100",
+   "title": "سبحان الله وبحمده (مائة)",
+   "periods": [
+    "morning",
+    "evening"
+   ],
+   "count": 100,
+   "text": {
+    "both": {
+     "src": "hj_muslim.json",
+     "unit": "idInBook=6678",
+     "start": "سبحان الله وبحمده",
+     "end": "سبحان الله وبحمده"
+    }
+   },
+   "virtue": {
+    "src": "hj_muslim.json",
+    "unit": "idInBook=6678",
+    "start": "لم يأت أحد يوم القيامة",
+    "end": "أو زاد عليه"
+   },
+   "source_display": "رواه مسلم",
+   "refs": [
+    [
+     "صحيح مسلم",
+     "2692",
+     "ترقيم محمد فؤاد عبد الباقي"
+    ]
+   ],
+   "witnesses": [
+    {
+     "layer": 1,
+     "who": "مسلم",
+     "verdict": "أخرجه في الصحيح",
+     "where": "صحيح مسلم 2692",
+     "evidence": "primary-text"
+    },
+    {
+     "layer": 4,
+     "who": "ابن تيمية",
+     "verdict": "أورده للعمل",
+     "where": "الكلم الطيب 16",
+     "evidence": "primary-text: OpenITI"
+    }
+   ]
+  },
+  {
+   "id": "kalimat",
+   "title": "أعوذ بكلمات الله التامات",
+   "periods": [
+    "evening"
+   ],
+   "count": 3,
+   "text": {
+    "evening": {
+     "src": "hj_tirmidhi.json",
+     "unit": "idInBook=3689",
+     "start": "أعوذ بكلمات الله التامات",
+     "end": "من شر ما خلق"
+    }
+   },
+   "virtue": {
+    "src": "hj_tirmidhi.json",
+    "unit": "idInBook=3689",
+    "start": "لم يضره حمة",
+    "end": "تلك الليلة"
+   },
+   "source_display": "رواه الترمذي",
+   "refs": [
+    [
+     "جامع الترمذي",
+     "3604",
+     "ترقيم أحمد شاكر — 3437 في طبعات أخرى"
+    ]
+   ],
+   "witnesses": [
+    {
+     "layer": 3,
+     "who": "الترمذي",
+     "verdict": "حسن",
+     "where": "الجامع",
+     "evidence": "primary-text"
+    },
+    {
+     "layer": 3,
+     "who": "الحاكم",
+     "verdict": "صحيح على شرط مسلم",
+     "where": "المستدرك 8280",
+     "evidence": "primary-text"
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "title": "اللهم عافني في بدني… / أعوذ بك من الكفر والفقر (أبو داود 5090)",
+   "reason": "مدار الحديث على جعفر بن ميمون، وقال فيه الإمام أحمد نفسه: «ليس بقوي في الحديث» و«أخشى أن يكون ضعيف الحديث»، وقال النسائي: ليس بالقوي. فيه تضعيف صريح من الإمام أحمد لراويه → ش3 + ش4."
+  },
+  {
+   "title": "حسبي الله لا إله إلا هو… سبعًا (أبو داود 5081)",
+   "reason": "موقوف على أبي الدرداء، والمرفوع عند ابن السني فيه نكارة. لم نجد شاهدين من الطبقات المعتمدة؛ تجويد إسناده عند ابن باز من المعاصرين (مساعد بحث لا شاهد). وفيه لفظ «صادقًا كان بها أو كاذبًا»."
+  },
+  {
+   "title": "أصبحنا وأصبح الملك لله رب العالمين… فتحه ونصره (أبو داود 5084)",
+   "reason": "لم نجد شاهدين من الطبقات المعتمدة، وحكم الألباني نفسه متعارض بين كتبه. يُعاد النظر لو ظهر شاهد معتبر."
+  },
+  {
+   "title": "من صلى عليّ حين يصبح عشرًا…",
+   "reason": "ضعّفه الألباني بعد أن حسّنه، وقال ابن باز: لا أعرف له صحة. والصلاة على النبي ﷺ مشروعة في كل وقت بلا تقييد."
+  },
+  {
+   "title": "آخر آيتين من سورة البقرة",
+   "reason": "ثابت في الصحيحين لكن لفظه «في ليلة» — من ورد الليل لا من أذكار المساء (العصر→المغرب)."
+  },
+  {
+   "title": "اللهم إني أسألك علمًا نافعًا… (ابن ماجه)",
+   "reason": "ذكر بعد سلام صلاة الفجر، من أذكار الصلاة لا من أذكار الصباح."
+  },
+  {
+   "title": "أستغفر الله وأتوب إليه مائة / لا إله إلا الله… مائة في اليوم",
+   "reason": "أوراد يومية مطلقة، ليست مقيدة بالصباح والمساء."
+  }
+ ],
+ "decisions": [
+  {
+   "date": "2026-11-30",
+   "by": "أحمد",
+   "decision": "«اللهم بك أصبحنا»: رواية الإمام أحمد والترمذي (الصباح: وإليك المصير، المساء: وإليك النشور)."
+  },
+  {
+   "date": "2026-11-30",
+   "by": "أحمد",
+   "decision": "لا تبديل لكلمة الوقت: الذكر يظهر في الفترة اللي نص روايته صريح فقط. النتيجة: «أمسينا وأمسى الملك لله» مساءً فقط، و«أصبحت أشهدك» و«ما أصبح بي من نعمة» و«أصبحنا على فطرة الإسلام» صباحًا فقط."
+  }
+ ]
+}
