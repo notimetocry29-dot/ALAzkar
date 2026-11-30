@@ -2,7 +2,7 @@
    كل النصوص الدينية تُقرأ من data/adhkar.json كما هي، ويُتحقق من بصمتها قبل العرض. */
 (() => {
   "use strict";
-  const VERSION = "1.0.0-beta.2";
+  const VERSION = "1.0.0-beta.3";
   const CAIRO = { lat: 30.0444, lng: 31.2357, name: "القاهرة" };
   const LS = {
     get(k, d) { try { const v = localStorage.getItem("alz." + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
@@ -122,12 +122,28 @@
   function applyTheme() {
     document.body.classList.toggle("morning", period === "morning");
     document.body.classList.toggle("evening", period === "evening");
-    $("themeColor").setAttribute("content", period === "morning" ? "#F4EEE3" : "#1E2430");
+    $("themeColor").setAttribute("content", period === "morning" ? "#F5F4ED" : "#262624");
     $("tabMorning").setAttribute("aria-selected", period === "morning");
     $("tabEvening").setAttribute("aria-selected", period === "evening");
     document.documentElement.style.setProperty("--fs", settings.fs + "px");
   }
   function measureBar() { document.documentElement.style.setProperty("--barH", $("bar").offsetHeight + 8 + "px"); }
+  // visible reading area: between the sticky bar and the counter dock
+  function viewArea() {
+    const top = $("bar").offsetHeight;
+    const dock = $("dock");
+    const bottom = dock.classList.contains("off") ? window.innerHeight : dock.getBoundingClientRect().top - 8;
+    return { top, bottom, mid: (top + bottom) / 2 };
+  }
+  // put card i in the middle of the screen (long cards: start right under the bar)
+  function centerOn(i, smooth) {
+    const c = cards[i];
+    if (!c) return;
+    const a = viewArea(), h = a.bottom - a.top, r = c.getBoundingClientRect();
+    let y = window.scrollY + (r.height > h - 16 ? r.top - a.top - 8 : r.top + r.height / 2 - a.mid);
+    if (y < 0) { const l = $("list"); l.style.paddingTop = (parseFloat(l.style.paddingTop) || 4) - y + "px"; y = 0; }
+    window.scrollTo({ top: y, behavior: smooth ? "smooth" : "auto" });
+  }
 
   function textNode(it) {
     const box = el("div", "text");
@@ -190,6 +206,7 @@
     const it = items[cur];
     const all = doneCount() === items.length;
     $("dock").classList.toggle("off", all);
+    $("list").classList.toggle("focus", !all);
     if (!it || all) return;
     const rem = prog.rem[it.id];
     $("dockNum").textContent = ar(rem);
@@ -238,9 +255,10 @@
     updateHeader(); updateDock();
     renderFinish();
     measureBar();
+    list.style.paddingTop = "4px";
     if (scrollToCur) {
       const fp = firstPending();
-      if (fp > 0) requestAnimationFrame(() => cards[fp].scrollIntoView({ block: "start" }));
+      if (fp >= 0) requestAnimationFrame(() => centerOn(fp, false));
       else window.scrollTo(0, 0);
     }
   }
@@ -267,7 +285,7 @@
       clearTimeout(foldT[i]);
       foldT[i] = setTimeout(() => {
         c.classList.add("folded");
-        if (nx >= 0) { setCur(nx); if (settings.auto) cards[nx].scrollIntoView({ behavior: "smooth", block: "start" }); }
+        if (nx >= 0) { setCur(nx); if (settings.auto) centerOn(nx, true); }
         else updateDock();
         updateCard(i);
         renderFinish();
@@ -286,16 +304,20 @@
     cards[cur].classList.remove("folded");
     updateCard(cur); updateHeader(); updateDock(); renderFinish();
   }
-  // if the active card has scrolled fully out of view, the dock follows the first pending card on screen
+  // after manual scrolling, the bright card + dock follow the pending card sitting in the middle of the screen
   function followScroll() {
-    const vh = window.innerHeight, top = $("bar").offsetHeight;
-    const r = cards[cur] && cards[cur].getBoundingClientRect();
-    if (r && r.bottom > top + 40 && r.top < vh - 110) return;
+    const a = viewArea();
+    const r = cards[cur] && !isDone(items[cur]) && cards[cur].getBoundingClientRect();
+    if (r && r.top <= a.mid && r.bottom >= a.mid) return;
+    let best = -1, bd = Infinity;
     for (let i = 0; i < cards.length; i++) {
       if (isDone(items[i])) continue;
       const q = cards[i].getBoundingClientRect();
-      if (q.bottom > top + 40 && q.top < vh - 110) { setCur(i); return; }
+      if (q.bottom < a.top || q.top > a.bottom) continue;
+      const d = q.top <= a.mid && q.bottom >= a.mid ? 0 : Math.min(Math.abs(q.top - a.mid), Math.abs(q.bottom - a.mid));
+      if (d < bd) { bd = d; best = i; }
     }
+    if (best >= 0 && best !== cur) setCur(best);
   }
 
   /* ---------- period switching ---------- */
