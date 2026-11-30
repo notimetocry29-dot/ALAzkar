@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F4EEE3" id="themeColor">
+<meta name="description" content="أذكار الصباح والمساء">
+<title>ALAzkar</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preload" href="fonts/Amiri-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/kfgqpc-hafs-18.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="morning">
+<div id="app">
+  <header class="top">
+    <button class="icon-btn" id="btnSettings" aria-label="الإعدادات">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg>
+    </button>
+    <div class="switch" role="tablist" aria-label="الفترة">
+      <button role="tab" data-period="morning" id="tabMorning">الصباح</button>
+      <button role="tab" data-period="evening" id="tabEvening">المساء</button>
+      <span class="switch-pill" aria-hidden="true"></span>
+    </div>
+    <span class="brand">ALAzkar</span>
+  </header>
+  <p class="hint" id="hint"></p>
+  <nav class="dots" id="dots" aria-label="التقدم"></nav>
+
+  <main class="reader" id="reader">
+    <div class="pos" id="pos"></div>
+    <p class="tag" id="tag" hidden></p>
+    <article class="text" id="text"></article>
+    <button class="details-btn" id="btnDetails" aria-expanded="false">تفاصيل</button>
+    <section class="details" id="details" hidden></section>
+  </main>
+
+  <section class="done" id="done" hidden>
+    <div class="done-mark" aria-hidden="true"></div>
+    <p class="done-title" id="doneTitle"></p>
+    <button class="soft-btn" id="btnRestart">ابدأ من جديد</button>
+  </section>
+
+  <footer class="counter" id="counter">
+    <button class="side-btn" id="btnPrev" aria-label="السابق">›</button>
+    <div class="tap" id="tap" role="button" aria-label="اضغط للعد">
+      <svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+        <circle class="ring-bg" cx="60" cy="60" r="52"/>
+        <circle class="ring-fg" id="ringFg" cx="60" cy="60" r="52"/>
+      </svg>
+      <span class="count" id="count"></span>
+      <span class="count-sub" id="countSub"></span>
+    </div>
+    <div class="side-col">
+      <button class="side-btn" id="btnNext" aria-label="التالي">‹</button>
+      <button class="side-btn small" id="btnUndo" aria-label="تراجع عن آخر عدّة">↶</button>
+    </div>
+  </footer>
+</div>
+
+<div class="sheet-back" id="sheetBack" hidden></div>
+<section class="sheet" id="sheet" hidden aria-label="الإعدادات">
+  <div class="sheet-handle"></div>
+  <div class="sheet-head"><h2>الإعدادات</h2><button class="soft-btn" id="btnClose">تم</button></div>
+  <label class="row">حجم الخط
+    <input type="range" id="setFont" min="20" max="40" step="1">
+  </label>
+  <div class="row"><span>الانتقال للذكر التالي بعد اكتمال العدد</span><button class="toggle" id="setAuto" role="switch"></button></div>
+  <div class="row"><span>الاهتزاز مع كل عدّة</span><button class="toggle" id="setVibe" role="switch"></button></div>
+  <div class="row"><span>اختيار الصباح والمساء تلقائيًا حسب المواقيت</span><button class="toggle" id="setAutoPeriod" role="switch"></button></div>
+  <div class="row col">
+    <span>الموقع لحساب المواقيت: <b id="locName"></b></span>
+    <div class="btns"><button class="soft-btn" id="btnLoc">استخدم موقعي</button><button class="soft-btn ghost" id="btnCairo">القاهرة</button></div>
+  </div>
+  <div class="times" id="times"></div>
+  <div class="row col">
+    <button class="soft-btn ghost" id="btnReset">مسح تقدم اليوم</button>
+  </div>
+  <p class="about">نسخة تجريبية · كل نص منسوخ من مصدره ومراجَع — <a href="https://github.com/notimetocry29-dot/ALAzkar/blob/main/REVIEW.md" target="_blank" rel="noopener">كشف المراجعة والمصادر</a> · <bdi dir="ltr" id="ver"></bdi></p>
+</section>
+
+<div class="toast" id="toast" hidden></div>
+
+<section class="fatal" id="fatal" hidden>
+  <p id="fatalMsg"></p>
+  <button class="soft-btn" id="btnFatal">إعادة المحاولة</button>
+</section>
+
+<script src="lib/adhan.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
