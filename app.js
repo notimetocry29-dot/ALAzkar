@@ -2,7 +2,7 @@
    كل النصوص الدينية تُقرأ من data/adhkar.json كما هي، ويُتحقق من بصمتها قبل العرض. */
 (() => {
   "use strict";
-  const VERSION = "1.0.0-beta.3";
+  const VERSION = "1.0.0-beta.4";
   const CAIRO = { lat: 30.0444, lng: 31.2357, name: "القاهرة" };
   const LS = {
     get(k, d) { try { const v = localStorage.getItem("alz." + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
@@ -18,7 +18,7 @@
   const tfmt = (d) => d.toLocaleTimeString("ar-EG", { hour: "numeric", minute: "2-digit" });
   const ymd = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 
-  const settings = Object.assign({ fs: 24, auto: true, vibe: true, autoPeriod: true }, LS.get("settings", {}));
+  const settings = Object.assign({ fs: 24, vibe: true, autoPeriod: true, light: false }, LS.get("settings", {}));
   let loc = LS.get("loc", CAIRO);
   let DATA = null;
   let period = "morning";
@@ -122,7 +122,9 @@
   function applyTheme() {
     document.body.classList.toggle("morning", period === "morning");
     document.body.classList.toggle("evening", period === "evening");
-    $("themeColor").setAttribute("content", period === "morning" ? "#F5F4ED" : "#262624");
+    document.body.classList.toggle("light", !!settings.light);
+    document.body.classList.toggle("dark", !settings.light);
+    $("themeColor").setAttribute("content", settings.light ? "#F5F4ED" : "#262624");
     $("tabMorning").setAttribute("aria-selected", period === "morning");
     $("tabEvening").setAttribute("aria-selected", period === "evening");
     document.documentElement.style.setProperty("--fs", settings.fs + "px");
@@ -192,7 +194,7 @@
     info.addEventListener("click", (e) => { e.stopPropagation(); openInfo(it); });
     c.addEventListener("pointerdown", () => c.classList.add("press"));
     ["pointerup", "pointercancel", "pointerleave"].forEach((ev) => c.addEventListener(ev, () => c.classList.remove("press")));
-    c.addEventListener("click", () => tap(i, true));   // click never fires after a scroll gesture, so scrolling can't count
+    c.addEventListener("click", () => { if (Date.now() < moveLock) return; tap(i, true); });   // click never fires after a scroll gesture, so scrolling can't count
     return c;
   }
   function updateCard(i) {
@@ -267,6 +269,7 @@
   function vibe(p) { if (settings.vibe && navigator.vibrate) try { navigator.vibrate(p); } catch {} }
   function setCur(i) { const old = cur; cur = i; if (old !== i && cards[old]) updateCard(old); if (cards[i]) updateCard(i); updateDock(); }
   const foldT = {};
+  let moveLock = 0;   // while the next dhikr glides to the middle, taps on the cards are ignored
   function tap(i, fromCard) {
     const it = items[i], c = cards[i];
     if (!it) return;
@@ -279,13 +282,14 @@
     const n = $("dockNum"); n.classList.add("bump"); setTimeout(() => n.classList.remove("bump"), 40);
     if (prog.rem[it.id] === 0) {
       vibe([28, 45, 28]);
+      moveLock = Date.now() + 900;
       const next = items.findIndex((x, j) => j > i && !isDone(x));
       const nx = next >= 0 ? next : firstPending();
       updateHeader();
       clearTimeout(foldT[i]);
       foldT[i] = setTimeout(() => {
         c.classList.add("folded");
-        if (nx >= 0) { setCur(nx); if (settings.auto) centerOn(nx, true); }
+        if (nx >= 0) { setCur(nx); centerOn(nx, true); }
         else updateDock();
         updateCard(i);
         renderFinish();
@@ -345,7 +349,7 @@
   function setToggle(el, v) { el.setAttribute("aria-checked", v ? "true" : "false"); }
   function renderSettings() {
     $("setFont").value = settings.fs;
-    setToggle($("setAuto"), settings.auto);
+    setToggle($("setLight"), !!settings.light);
     setToggle($("setVibe"), settings.vibe);
     setToggle($("setAutoPeriod"), settings.autoPeriod);
     $("locName").textContent = loc.name;
@@ -376,7 +380,7 @@
     $("sheetBack").onclick = closeSheet;
     $("btnClose").onclick = closeSheet;
     $("setFont").oninput = (e) => { settings.fs = +e.target.value; saveSettings(); applyTheme(); };
-    $("setAuto").onclick = () => { settings.auto = !settings.auto; saveSettings(); renderSettings(); };
+    $("setLight").onclick = () => { settings.light = !settings.light; saveSettings(); applyTheme(); renderSettings(); };
     $("setVibe").onclick = () => { settings.vibe = !settings.vibe; saveSettings(); renderSettings(); };
     $("setAutoPeriod").onclick = () => {
       settings.autoPeriod = !settings.autoPeriod; saveSettings();
@@ -433,5 +437,11 @@
   wire();
   $("btnFatal").onclick = () => start(true);
   start(false);
-  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+  if ("serviceWorker" in navigator) {
+    // when a new version is deployed, take it over immediately (one reload) instead of showing the old cached app
+    const hadSW = !!navigator.serviceWorker.controller;
+    let reloaded = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => { if (hadSW && !reloaded) { reloaded = true; location.reload(); } });
+    navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then((r) => r.update()).catch(() => {});
+  }
 })();

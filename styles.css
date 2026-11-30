@@ -1,12 +1,12 @@
 @font-face { font-family: "Amiri"; src: url("fonts/Amiri-Regular.woff2") format("woff2"); font-display: block; }
 @font-face { font-family: "Hafs"; src: url("fonts/kfgqpc-hafs-18.woff2") format("woff2"); font-display: block; }
 
-/* Claude-style palettes (ivory + clay by day, warm charcoal by night) — buttery: no pure white, no pure black */
-body.morning {
+/* Claude-style palettes — dark is the default; light is an option in settings. Buttery: no pure white, no pure black */
+body.light {
   --bg: #F5F4ED; --bg2: #EAE7DC; --card: #FAF9F5; --ink: #3D3929; --muted: #8A8778;
   --accent: #C96442; --accent-soft: #E6BBA8; --ring: #E3E0D4; --chip: #F0EEE6; --ink2: #6B675C; --shadow: rgba(61, 57, 41, .09);
 }
-body.evening {
+body.dark {
   --bg: #262624; --bg2: #1F1E1D; --card: #30302E; --ink: #E8E6DC; --muted: #9C9A92;
   --accent: #D97757; --accent-soft: #74483A; --ring: #3F3E3A; --chip: #3A3936; --ink2: #C2C0B6; --shadow: rgba(0, 0, 0, .30);
 }

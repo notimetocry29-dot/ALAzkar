@@ -1,5 +1,5 @@
 /* ALAzkar service worker — everything is cached on first open so the app works fully offline. */
-const CACHE = "alazkar-v3";
+const CACHE = "alazkar-v4";
 const ASSETS = [
   "./", "index.html", "styles.css", "app.js", "manifest.webmanifest",
   "lib/adhan.umd.min.js",
@@ -21,10 +21,10 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== self.location.origin) return;
-  // "reload" requests (integrity retry) go to the network first
-  if (req.cache === "reload") {
-    e.respondWith(fetch(req).then((r) => { const c = r.clone(); caches.open(CACHE).then((x) => x.put(req, c)); return r; }).catch(() => caches.match(req)));
-    return;
-  }
-  e.respondWith(caches.match(req, { ignoreSearch: true }).then((hit) => hit || fetch(req)));
+  // network first (always the latest version when online), cache as the offline fallback
+  e.respondWith(
+    fetch(req, { cache: "no-cache" })
+      .then((r) => { if (r.ok) { const c = r.clone(); caches.open(CACHE).then((x) => x.put(req, c)); } return r; })
+      .catch(() => caches.match(req, { ignoreSearch: true }))
+  );
 });
