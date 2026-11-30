@@ -2,7 +2,7 @@
    كل النصوص الدينية تُقرأ من data/adhkar.json كما هي، ويُتحقق من بصمتها قبل العرض. */
 (() => {
   "use strict";
-  const VERSION = "1.0.0-beta.1";
+  const VERSION = "1.0.0-beta.2";
   const CAIRO = { lat: 30.0444, lng: 31.2357, name: "القاهرة" };
   const LS = {
     get(k, d) { try { const v = localStorage.getItem("alz." + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
@@ -18,7 +18,7 @@
   const tfmt = (d) => d.toLocaleTimeString("ar-EG", { hour: "numeric", minute: "2-digit" });
   const ymd = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 
-  const settings = Object.assign({ fs: 26, auto: true, vibe: true, autoPeriod: true }, LS.get("settings", {}));
+  const settings = Object.assign({ fs: 24, auto: true, vibe: true, autoPeriod: true }, LS.get("settings", {}));
   let loc = LS.get("loc", CAIRO);
   let DATA = null;
   let period = "morning";
@@ -96,12 +96,8 @@
   /* ---------- progress ---------- */
   function loadProgress() {
     prog = LS.get("p." + key, null);
-    if (!prog || !prog.rem) {
-      prog = { idx: 0, rem: {} };
-      for (const it of items) prog.rem[it.id] = it.count;
-    }
-    for (const it of items) if (prog.rem[it.id] == null) prog.rem[it.id] = it.count;
-    prog.idx = Math.min(prog.idx || 0, items.length - 1);
+    if (!prog || !prog.rem) prog = { rem: {} };
+    for (const it of items) if (prog.rem[it.id] == null || prog.rem[it.id] > it.count) prog.rem[it.id] = it.count;
   }
   function save() { LS.set("p." + key, prog); }
   function cleanupOld() {
@@ -113,9 +109,16 @@
       }
     } catch {}
   }
-  const allDone = () => items.every((it) => prog.rem[it.id] === 0);
+  const isDone = (it) => prog.rem[it.id] === 0;
+  const doneCount = () => items.filter(isDone).length;
+  const firstPending = () => items.findIndex((it) => !isDone(it));
 
   /* ---------- render ---------- */
+  const SVG_UNDO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg>';
+  const SVG_CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+  const times_ar = (n) => (n === 1 ? "مرة واحدة" : n === 2 ? "مرتين" : n <= 10 ? `${ar(n)} مرات` : `${ar(n)} مرة`);
+
   function applyTheme() {
     document.body.classList.toggle("morning", period === "morning");
     document.body.classList.toggle("evening", period === "evening");
@@ -124,126 +127,175 @@
     $("tabEvening").setAttribute("aria-selected", period === "evening");
     document.documentElement.style.setProperty("--fs", settings.fs + "px");
   }
-  function renderDots() {
-    const box = $("dots");
-    box.textContent = "";
-    items.forEach((it, i) => {
-      const b = document.createElement("button");
-      b.setAttribute("aria-label", `الذكر ${ar(i + 1)}`);
-      if (prog.rem[it.id] === 0) b.classList.add("ok");
-      if (i === prog.idx) b.classList.add("cur");
-      b.onclick = () => go(i);
-      box.appendChild(b);
-    });
-  }
-  function renderText(it) {
-    const el = $("text");
-    el.textContent = "";
+  function measureBar() { document.documentElement.style.setProperty("--barH", $("bar").offsetHeight + 8 + "px"); }
+
+  function textNode(it) {
+    const box = el("div", "text");
     const v = it.periods[period];
     if (v.quran) {
       for (const blk of v.quran) {
-        const s = document.createElement("div");
-        s.className = "sura";
+        const s = el("div", "sura");
         const ayat = [];
         for (const part of blk.parts) {
-          if (part.kind === "basmala") {
-            const b = document.createElement("span");
-            b.className = "basmala";
-            b.textContent = part.text;
-            s.appendChild(b);
-          } else ayat.push(part.text);
+          if (part.kind === "basmala") s.appendChild(el("span", "basmala", part.text));
+          else ayat.push(part.text);
         }
-        const q = document.createElement("span");
-        q.className = "quran";
-        q.textContent = ayat.join(" ");
-        s.appendChild(q);
-        el.appendChild(s);
+        s.appendChild(el("span", "quran", ayat.join(" ")));
+        box.appendChild(s);
       }
-    } else {
-      el.textContent = v.text;
-    }
+    } else box.appendChild(el("span", "hadith", v.text));
+    return box;
   }
-  function renderDetails(it) {
-    const box = $("details");
+  function openInfo(it) {
+    const box = $("infoBody");
     box.textContent = "";
     const virtue = period === "evening" && it.virtue_evening ? it.virtue_evening : it.virtue;
-    if (virtue) {
-      const l = document.createElement("span"); l.className = "lbl"; l.textContent = "الفضل";
-      const p = document.createElement("div"); p.textContent = virtue;
-      box.append(l, p);
-    }
-    const s = document.createElement("div"); s.className = "src"; s.textContent = it.source_display;
-    box.appendChild(s);
+    if (virtue) box.append(el("span", "lbl", "الفضل"), el("div", "", virtue));
+    box.append(el("span", "lbl", "المصدر"), el("div", "src", it.source_display));
+    $("info").hidden = false; $("infoBack").hidden = false;
   }
-  function renderCounter(it) {
-    const rem = prog.rem[it.id];
-    $("count").textContent = ar(rem);
-    $("countSub").textContent = it.count > 1 ? `من ${ar(it.count)}` : "";
-    const C = 2 * Math.PI * 52;
-    const fg = $("ringFg");
-    fg.style.strokeDasharray = C;
-    fg.style.strokeDashoffset = C * (rem / it.count);
-  }
-  function render(resetScroll) {
-    applyTheme();
-    $("hint").textContent = hintFor(period, new Date());
-    if (allDone()) {
-      $("reader").hidden = true; $("counter").hidden = true; $("dots").hidden = true;
-      $("done").hidden = false;
-      $("doneTitle").textContent = `تمّت أذكار ${PERIOD_AR[period]}`;
-      return;
-    }
-    $("reader").hidden = false; $("counter").hidden = false; $("dots").hidden = false; $("done").hidden = true;
-    const it = items[prog.idx];
-    $("pos").textContent = `${ar(prog.idx + 1)} من ${ar(items.length)}`;
+  function closeInfo() { $("info").hidden = true; $("infoBack").hidden = true; }
+  const SVG_I = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.1"/></svg>';
+  function buildCard(it, i) {
+    const c = el("article", "card");
+    c.dataset.i = i;
+    const top = el("div", "card-top");
+    top.appendChild(el("span", "chip", times_ar(it.count)));
     const tag = TAGS[it.id] && TAGS[it.id][period];
-    $("tag").hidden = !tag; $("tag").textContent = tag || "";
-    renderText(it);
-    renderDetails(it);
-    renderCounter(it);
-    renderDots();
-    if (resetScroll) $("reader").scrollTop = 0;
+    if (tag) top.appendChild(el("span", "chip tag", tag));
+    const info = el("button", "info");
+    info.innerHTML = SVG_I;
+    info.appendChild(document.createTextNode(it.virtue || it.virtue_evening ? "الفضل" : "المصدر"));
+    top.appendChild(info);
+    const txt = textNode(it);
+    const tick = el("span", "tick"); tick.innerHTML = SVG_CHECK;
+    const v = it.periods[period];
+    const peek = el("span", "peek", v.text || v.quran[0].parts.find((p) => p.kind !== "basmala").text);
+    txt.prepend(tick); txt.appendChild(peek);
+    c.append(top, txt);
+    info.addEventListener("click", (e) => { e.stopPropagation(); openInfo(it); });
+    c.addEventListener("pointerdown", () => c.classList.add("press"));
+    ["pointerup", "pointercancel", "pointerleave"].forEach((ev) => c.addEventListener(ev, () => c.classList.remove("press")));
+    c.addEventListener("click", () => tap(i, true));   // click never fires after a scroll gesture, so scrolling can't count
+    return c;
   }
-  function go(i) {
-    if (i < 0 || i >= items.length) return;
-    prog.idx = i; save();
-    $("details").hidden = true; $("btnDetails").setAttribute("aria-expanded", "false");
-    render(true);
+  function updateCard(i) {
+    const it = items[i], c = cards[i];
+    const done = prog.rem[it.id] === 0;
+    c.classList.toggle("done", done);
+    if (!done) c.classList.remove("folded");
+    c.classList.toggle("cur", i === cur && !done);
   }
-  function nextPending() {
-    for (let k = 1; k <= items.length; k++) {
-      const j = (prog.idx + k) % items.length;
-      if (prog.rem[items[j].id] > 0) return j;
+  function updateDock() {
+    const it = items[cur];
+    const all = doneCount() === items.length;
+    $("dock").classList.toggle("off", all);
+    if (!it || all) return;
+    const rem = prog.rem[it.id];
+    $("dockNum").textContent = ar(rem);
+    $("dockSub").textContent = !LS.get("seenTap", false) && rem === it.count ? "اضغط هنا أو على الذكر" : `باقي من ${ar(it.count)}`;
+    $("dockFill").style.width = `${((it.count - rem) / it.count) * 100}%`;
+    $("dockUndo").disabled = rem === it.count;
+  }
+  function updateHeader() {
+    const n = doneCount();
+    $("tally").textContent = `${ar(n)}/${ar(items.length)}`;
+    $("progFill").style.width = `${(n / items.length) * 100}%`;
+    $("hint").textContent = hintFor(period, new Date());
+  }
+  function nextStepText() {
+    const now = new Date();
+    if (period === "morning") return `أذكار المساء — وقتها المختار من العصر ${tfmt(times(now).asr)}`;
+    const t = times(now);
+    const f = now < t.fajr ? t.fajr : times(new Date(now.getTime() + 864e5)).fajr;
+    return `أذكار الصباح — بعد الفجر ${tfmt(f)}`;
+  }
+  function renderFinish() {
+    let f = $("finish");
+    if (doneCount() !== items.length) { if (f) f.remove(); return; }
+    if (f) return;
+    f = el("section", "finish"); f.id = "finish";
+    const m = el("div", "mark"); m.innerHTML = SVG_CHECK;
+    const b = el("button", "link-btn", "ابدأ من جديد");
+    let armed = false;
+    b.onclick = () => {
+      if (!armed) { armed = true; b.textContent = "اضغط تاني للتأكيد"; setTimeout(() => { armed = false; b.textContent = "ابدأ من جديد"; }, 3000); return; }
+      LS.del("p." + key); loadProgress(); renderAll(true);
+    };
+    f.append(m, el("p", "big", `تمّت أذكار ${PERIOD_AR[period]}`), el("p", "next", nextStepText()), b);
+    $("list").appendChild(f);
+    setTimeout(() => f.scrollIntoView({ behavior: "smooth", block: "center" }), 350);
+  }
+  let cards = [], cur = 0;
+  function renderAll(scrollToCur) {
+    applyTheme();
+    const list = $("list");
+    list.textContent = "";
+    cards = items.map(buildCard);
+    cards.forEach((c, i) => { if (isDone(items[i])) c.classList.add("folded"); list.appendChild(c); });
+    cur = Math.max(0, firstPending());
+    cards.forEach((_, i) => updateCard(i));
+    updateHeader(); updateDock();
+    renderFinish();
+    measureBar();
+    if (scrollToCur) {
+      const fp = firstPending();
+      if (fp > 0) requestAnimationFrame(() => cards[fp].scrollIntoView({ block: "start" }));
+      else window.scrollTo(0, 0);
     }
-    return -1;
   }
 
   /* ---------- counting ---------- */
   function vibe(p) { if (settings.vibe && navigator.vibrate) try { navigator.vibrate(p); } catch {} }
-  let advTimer = null;
-  function tap() {
-    const it = items[prog.idx];
+  function setCur(i) { const old = cur; cur = i; if (old !== i && cards[old]) updateCard(old); if (cards[i]) updateCard(i); updateDock(); }
+  const foldT = {};
+  function tap(i, fromCard) {
+    const it = items[i], c = cards[i];
     if (!it) return;
-    const tapEl = $("tap");
-    tapEl.classList.add("pulse"); setTimeout(() => tapEl.classList.remove("pulse"), 110);
-    if (prog.rem[it.id] === 0) { const j = nextPending(); if (j >= 0) go(j); return; }
+    if (isDone(it)) { if (fromCard) c.classList.toggle("folded"); return; }
+    if (i !== cur) setCur(i);
     prog.rem[it.id] -= 1;
     save();
+    if (!LS.get("seenTap", false)) LS.set("seenTap", true);
+    c.classList.add("flash"); setTimeout(() => c.classList.remove("flash"), 30);
+    const n = $("dockNum"); n.classList.add("bump"); setTimeout(() => n.classList.remove("bump"), 40);
     if (prog.rem[it.id] === 0) {
       vibe([28, 45, 28]);
-      renderCounter(it); renderDots();
-      if (allDone()) { clearTimeout(advTimer); advTimer = setTimeout(() => render(true), 600); return; }
-      if (settings.auto) { clearTimeout(advTimer); advTimer = setTimeout(() => { const j = nextPending(); if (j >= 0) go(j); }, 450); }
+      const next = items.findIndex((x, j) => j > i && !isDone(x));
+      const nx = next >= 0 ? next : firstPending();
+      updateHeader();
+      clearTimeout(foldT[i]);
+      foldT[i] = setTimeout(() => {
+        c.classList.add("folded");
+        if (nx >= 0) { setCur(nx); if (settings.auto) cards[nx].scrollIntoView({ behavior: "smooth", block: "start" }); }
+        else updateDock();
+        updateCard(i);
+        renderFinish();
+      }, 380);
+      updateCard(i); updateDock();
     } else {
       vibe(12);
-      renderCounter(it);
+      updateDock();
     }
   }
   function undo() {
-    const it = items[prog.idx];
-    if (!it) return;
-    clearTimeout(advTimer);
-    if (prog.rem[it.id] < it.count) { prog.rem[it.id] += 1; save(); render(false); }
+    const it = items[cur];
+    if (!it || prog.rem[it.id] >= it.count) return;
+    clearTimeout(foldT[cur]);
+    prog.rem[it.id] += 1; save();
+    cards[cur].classList.remove("folded");
+    updateCard(cur); updateHeader(); updateDock(); renderFinish();
+  }
+  // if the active card has scrolled fully out of view, the dock follows the first pending card on screen
+  function followScroll() {
+    const vh = window.innerHeight, top = $("bar").offsetHeight;
+    const r = cards[cur] && cards[cur].getBoundingClientRect();
+    if (r && r.bottom > top + 40 && r.top < vh - 110) return;
+    for (let i = 0; i < cards.length; i++) {
+      if (isDone(items[i])) continue;
+      const q = cards[i].getBoundingClientRect();
+      if (q.bottom > top + 40 && q.top < vh - 110) { setCur(i); return; }
+    }
   }
 
   /* ---------- period switching ---------- */
@@ -259,7 +311,7 @@
     key = keyFor(p, now);
     items = DATA.items.filter((it) => it.periods[p]);
     loadProgress();
-    render(true);
+    renderAll(true);
   }
   function tick() {
     const p = currentPeriod(new Date());
@@ -296,29 +348,8 @@
 
   /* ---------- wire ---------- */
   function wire() {
-    $("tap").addEventListener("pointerdown", (e) => { e.preventDefault(); tap(); });
-    $("btnUndo").onclick = undo;
-    $("btnNext").onclick = () => go(prog.idx + 1);
-    $("btnPrev").onclick = () => go(prog.idx - 1);
-    $("tabMorning").onclick = () => setPeriod("morning", true);
-    $("tabEvening").onclick = () => setPeriod("evening", true);
-    $("btnDetails").onclick = () => {
-      const open = $("details").hidden;
-      $("details").hidden = !open;
-      $("btnDetails").setAttribute("aria-expanded", open ? "true" : "false");
-      if (open) setTimeout(() => $("details").scrollIntoView({ behavior: "smooth", block: "nearest" }), 30);
-    };
-    $("btnRestart").onclick = () => { LS.del("p." + key); loadProgress(); render(true); };
-    // swipe on the reading area: right = next, left = previous (same as the gym app)
-    let sx = null, sy = null;
-    $("reader").addEventListener("touchstart", (e) => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
-    $("reader").addEventListener("touchend", (e) => {
-      if (sx == null) return;
-      const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
-      sx = null;
-      if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.6) go(prog.idx + (dx > 0 ? 1 : -1));
-    }, { passive: true });
-
+    $("tabMorning").onclick = () => { if (period !== "morning") setPeriod("morning", true); };
+    $("tabEvening").onclick = () => { if (period !== "evening") setPeriod("evening", true); };
     $("btnSettings").onclick = openSheet;
     $("sheetBack").onclick = closeSheet;
     $("btnClose").onclick = closeSheet;
@@ -339,9 +370,22 @@
       );
     };
     $("btnCairo").onclick = () => { loc = CAIRO; LS.set("loc", loc); renderSettings(); tick(); };
-    $("btnReset").onclick = () => { LS.del("p." + key); loadProgress(); closeSheet(); render(true); toast(`اتمسح تقدم أذكار ${PERIOD_AR[period]}`); };
+    let rArm = false;
+    $("btnReset").onclick = () => {
+      const b = $("btnReset");
+      if (!rArm) { rArm = true; b.textContent = "اضغط تاني للتأكيد"; b.classList.add("danger"); setTimeout(() => { rArm = false; b.textContent = "مسح تقدم اليوم"; b.classList.remove("danger"); }, 3000); return; }
+      rArm = false; b.textContent = "مسح تقدم اليوم"; b.classList.remove("danger");
+      LS.del("p." + key); loadProgress(); closeSheet(); renderAll(true); toast(`اتمسح تقدم أذكار ${PERIOD_AR[period]}`);
+    };
     $("toast").onclick = () => ($("toast").hidden = true);
     document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") { tick(); keepAwake(); } });
+    window.addEventListener("resize", measureBar);
+    let st = null;
+    window.addEventListener("scroll", () => { clearTimeout(st); st = setTimeout(followScroll, 140); }, { passive: true });
+    $("dockTap").addEventListener("click", () => tap(cur, false));
+    $("dockUndo").onclick = undo;
+    $("infoBack").onclick = closeInfo;
+    $("infoClose").onclick = closeInfo;
     setInterval(tick, 30000);
   }
 

@@ -1,5 +1,5 @@
 /* ALAzkar service worker — everything is cached on first open so the app works fully offline. */
-const CACHE = "alazkar-v1";
+const CACHE = "alazkar-v2";
 const ASSETS = [
   "./", "index.html", "styles.css", "app.js", "manifest.webmanifest",
   "lib/adhan.umd.min.js",
